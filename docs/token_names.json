@@ -1,0 +1,3788 @@
+{
+ "RmEventInfo": {
+  "uv60hgDW": "?",
+  "VjJQ51uG": "?",
+  "m8ivD4NX": "?"
+ },
+ "RmResumeInfo": {
+  "uv60hgDW": "?",
+  "U9iHsau3": "?",
+  "qo3PECw6": "?",
+  "LJas52VE": "?",
+  "8prQv5nz": "?",
+  "dUX7Pt5i": "?"
+ },
+ "UserRmInfo": {
+  "U9iHsau3": "?",
+  "qo3PECw6": "?",
+  "5rMfWv4X": "?"
+ },
+ "UserRmOperationMissionInfo": {
+  "qo3PECw6": "?",
+  "UgX1Es9x": "?",
+  "0XUs3Tv6": "?",
+  "qx8VrR1c": "?",
+  "b6PwoB37": "?",
+  "qLke7K8f": "?"
+ },
+ "UserRmActualInfo": {
+  "r21y0YzS": "?",
+  "h0XJ2nPj": "?",
+  "1w6Ju7Ie": "?",
+  "0VBhN1UC": "?",
+  "Zh73m5Nq": "?",
+  "Y3oqiA8S": "?",
+  "PH7Hg4Zh": "?"
+ },
+ "UserMailInfo": {
+  "ynP26rjD": "MailId",
+  "9m5yIkCK": "IconType",
+  "fbcj5Aq9": "?",
+  "Wk1v6upb": "?",
+  "u7Z1DYz4": "AttachType",
+  "7iJpH5zZ": "TargetInfo",
+  "14Y7jihw": "?",
+  "f5LHNT4v": "SendDate",
+  "k0qX5yQd": "OpenDate",
+  "0Sba4mZ9": "ReceiveDate",
+  "eGv8Da2s": "ProtectDate"
+ },
+ "UserMateriaInfo": {
+  "H5jBL0Vf": "?",
+  "Qy5EvcK1": "?"
+ },
+ "UserLoginBonusSpInfo": {
+  "deDr9L46": "Id",
+  "uJK9ac2V": "LoginDayInfo",
+  "IFQ70DYS": "StartYMD",
+  "c46Ayz8I": "EndYMD"
+ },
+ "UserGrandMissionInfo": {
+  "fK3W9qYA": "ScheduleId",
+  "zF6QIY2r": "GroupId",
+  "V36ygRYs": "ChallengeId",
+  "oz5Vt6AR": "ProgressValue",
+  "Ag8bisM0": "IsClear",
+  "QCLs6SV8": "IsGetReward",
+  "0H8s6SnP": "IsBonusDisp"
+ },
+ "UserExchangePrizeInfo": {
+  "d9gKeu0T": "ExchangeId",
+  "0zBQbX4N": "ExchangeCount"
+ },
+ "UserInfo": {
+  "9Tbns0eI": "?",
+  "9qh17ZUf": "BattleRepeatVariableIntervalFrame",
+  "m3Wghr1j": "?",
+  "JC61TPqS": "?",
+  "c52MWCji": "?",
+  "D3fzIL1s": "?",
+  "3ES8GAu4": "?",
+  "6Nf5risL": "?",
+  "mESKDlqL": "?",
+  "iVN1HD3p": "?",
+  "RmcTgxDi": "?",
+  "NYVBQZG7": "?",
+  "CXyUMF9C": "?",
+  "e8Si6TGh": "?",
+  "40w6brpQ": "?",
+  "jHstiL12": "?",
+  "D2I1Vtog": "?",
+  "GBjEs49R": "?",
+  "PZKEB1Q0": "?",
+  "NfbJc75s": "?",
+  "p2BLv5m1": "?",
+  "uHmGA2V4": "?",
+  "F0bCxp5m": "?",
+  "GwtMEDfU": "?",
+  "X6jT6zrQ": "?",
+  "hnGS85wU": "?",
+  "true": "?",
+  "0": "?"
+ },
+ "sgUserExtraChallengeInfo": {
+  "qo3PECw6": "MissionID",
+  "qdhWF7z9": "ClearInfo",
+  "wf5Toh4k": "ProvisionalClearInfo",
+  "JJuN3uaH": "UnitSeriesInfo"
+ },
+ "UserSwitchInfo": {
+  "5opcUT9t": "?",
+  "juA0Z4m7": "EndDate"
+ },
+ "UserQuestSubInfo": {
+  "Z34jU7ue": "QuestId",
+  "7Svg2kdT": "QuestSubId",
+  "4kcAD9fW": "QuestState",
+  "0G7J2vfD": "Progress"
+ },
+ "UserMateriaDictionary": {
+  "KJv6V7G9": "?"
+ },
+ "UserSeasonEventPointInfo": {
+  "9Tbns0eI": "UserId",
+  "L9IAY8iW": "SeasonEventScheduleId",
+  "pvS5A4kE": "SeasonEventId",
+  "6uIYE15X": "TargetId",
+  "7HSK9eBV": "TotalPoint",
+  "R0H2UTVZ": "ClearInfo"
+ },
+ "UserParadeInfo": {
+  "52ibRBqw": "?",
+  "7SPHKY1j": "?",
+  "UbQ26oH4": "?",
+  "pvS5A4kE": "?",
+  "ej7aEzn5": "?"
+ },
+ "sgUserParadeBlacklistInfo": {
+  "3JND4wjr": "?"
+ },
+ "UserParadeArchiveInfo": {
+  "9Tbns0eI": "+0x28",
+  "L9IAY8iW": "+0x40",
+  "qo3PECw6": "+0x44",
+  "pvS5A4kE": "+0x48",
+  "6DuiWx05": "+0x4c",
+  "7HSK9eBV": "+0x50",
+  "cH15BhQ0": "+0x54",
+  "qf9S3TLg": "+0x58",
+  "jE9V1oSk": "+0x5c",
+  "0A7msQc9": "+0x60",
+  "wF5Ac6ey": "+0x68",
+  "km0aS4b1": "+0x80",
+  "Apfj8IT2": "+0x98",
+  "6d9x1vIU": "+0xb0",
+  "5EWcu4M8": "+0xb8"
+ },
+ "UserParadeArchiveInfoNow": {
+  "9Tbns0eI": "?",
+  "L9IAY8iW": "?",
+  "qo3PECw6": "?",
+  "pvS5A4kE": "?",
+  "6DuiWx05": "?",
+  "7HSK9eBV": "?",
+  "cH15BhQ0": "?",
+  "qf9S3TLg": "?",
+  "jE9V1oSk": "?",
+  "0A7msQc9": "?",
+  "wF5Ac6ey": "?",
+  "km0aS4b1": "?",
+  "Apfj8IT2": "?",
+  "6d9x1vIU": "?",
+  "5EWcu4M8": "?"
+ },
+ "UserItemDictionary": {
+  "KJv6V7G9": "?"
+ },
+ "UserImportantItemInfo": {
+  "2dfixko3": "?",
+  "Qy5EvcK1": "?"
+ },
+ "UserPartyDeckInfo": {
+  "r21y0YzS": "?",
+  "G4L0YIB2": "?",
+  "2A6fYiEC": "?",
+  "w1JG7i9j": "?"
+ },
+ "UserUnitPowerUpPointInfo": {
+  "woghJa61": "+0x24",
+  "XeRVw3s2": "+0x28",
+  "jWS57HG3": "+0x30",
+  "LD4UJaf0": "+0x38",
+  "ui34MYgo": "+0x3c",
+  "5sNq90o6": "+0x40",
+  "0xgsDY9E": "+0x44",
+  "VSL4Wj9z": "+0x48",
+  "y7Z5AmhC": "+0x4c",
+  "h5s68EtJ": "+0x50",
+  "eu2DXK4I": "+0x54",
+  "8RUQtk4i": "+0x58",
+  "8cj19yhb": "+0x5c",
+  "rjK5oB1H": "+0x60",
+  "16NCtrGw": "+0x64"
+ },
+ "UserSpDungeonInfo": {
+  "0iWgxc1X": "CondType",
+  "B2FW5Qjq": "CondParam",
+  "Nf7IsB4A": "AreaId",
+  "n2zX3VpH": "DungeonId",
+  "3rhPSiK1": "SelectYmd",
+  "cD5iTP63": "SelectYmdRestTime",
+  "iyx5Xv6I": "ReleaseEndRestTime",
+  "H3tLd5k8": "DungeonRelease"
+ },
+ "UserTermsOfServiceInfo": {
+  "73b1uBje": "?",
+  "18eib4wX": "?"
+ },
+ "UserLearningInfo": {
+  "4H9uANJx": "?"
+ },
+ "sgUserComebackQuestInfo": {
+  "9Tbns0eI": "UserId",
+  "MqUuo1XR": "ComebackId",
+  "zF6QIY2r": "GroupId",
+  "ElOXu3qi": "ComebackQuestId",
+  "Pzn5h0Ga": "ConditionInfo",
+  "5rMfWv4X": "Progress",
+  "6tSP4s8J": "State"
+ },
+ "UserDiamondInfo": {
+  "cb3WmiD0": "?",
+  "T7sah9rc": "?"
+ },
+ "UserTowerInfo": {
+  "uv60hgDW": "?",
+  "U9iHsau3": "?",
+  "qo3PECw6": "?",
+  "5rMfWv4X": "?"
+ },
+ "UserTowerPartyDeckInfo": {
+  "r21y0YzS": "?",
+  "G4L0YIB2": "?",
+  "2A6fYiEC": "?"
+ },
+ "UserUnitFavorite": {
+  "og2GHy49": "?"
+ },
+ "UserQuestInfo": {
+  "Z34jU7ue": "QuestId",
+  "4kcAD9fW": "QuestState",
+  "VjJQ51uG": "StartTime",
+  "m8ivD4NX": "EndTime"
+ },
+ "UserEquipItemDictionary": {
+  "KJv6V7G9": "?"
+ },
+ "UserTeamInfo": {
+  "7wV3QZ80": "?",
+  "B6H34Mea": "?",
+  "B6kyCQ9M": "?",
+  "m0bD2zwU": "?",
+  "5sEbN01y": "?",
+  "xDm19iGS": "?",
+  "zo76TkaG": "?",
+  "T1J8Avne": "?",
+  "tsT4vP7w": "?",
+  "T1Lm7WdD": "?",
+  "NULFd7v3": "?",
+  "Xu7L1dNM": "?",
+  "4BI0WKjQ": "?",
+  "92LoiU76": "?",
+  "9w3Pi6XJ": "?",
+  "7UR4J2SE": "?",
+  "0XUs3Tv6": "?",
+  "Utx8P1Qo": "?",
+  "Wk1v6upb": "?",
+  "gXb32xzQ": "?",
+  "i6qUd7bG": "?",
+  "n69quiCJ": "?",
+  "Ddsg1be4": "?",
+  "Le8Z5cS0": "?",
+  "zR0pYjb2": "?",
+  "9vBE36PW": "?",
+  "n3G5ItVX": "?",
+  "UIL6Ft1T": "?",
+  "rq9wWrt0": "?",
+  "K3NhECDq": "?",
+  "gEyJKQBa": "?"
+ },
+ "UserPlayerEmblemInfo": {
+  "0w6XzofV": "EmblemId"
+ },
+ "UserExviusPointInfo": {
+  "kRPFs6T4": "?",
+  "Jh4Y5zTN": "?",
+  "3Qtws0oX": "?"
+ },
+ "UserUnitAddLvInfo": {
+  "og2GHy49": "UserUnitId",
+  "9Tbns0eI": "UserId",
+  "P8S2IV7C": "AddLv",
+  "5jt38QPq": "UniqueOverLimitCnt"
+ },
+ "UserMonsterDictionary": {
+  "KJv6V7G9": "?",
+  "z41pMJvC": "?",
+  "4yk1JQBs": "?"
+ },
+ "UserSpChallengeInfo": {
+  "fK3W9qYA": "ScheduleId",
+  "zF6QIY2r": "GroupId",
+  "V36ygRYs": "ChallengeId",
+  "oz5Vt6AR": "ProgressValue",
+  "Ag8bisM0": "IsClear",
+  "QCLs6SV8": "IsGetReward"
+ },
+ "UserUnitDictionary": {
+  "KJv6V7G9": "?"
+ },
+ "UserLoginBonusInfo": {
+  "a3ZcU6gv": "LoginBonusId",
+  "uJK9ac2V": "LoginDayInfo"
+ },
+ "UserItemInfo": {
+  "tL6G9egd": "?",
+  "Qy5EvcK1": "?"
+ },
+ "UserEquipItemInfo": {
+  "J1YX9kmM": "?",
+  "Qy5EvcK1": "?"
+ },
+ "UserArchiveInfo": {
+  "NYb0Cri6": "ArchiveId",
+  "6gAX1BpC": "ArchiveValue"
+ },
+ "UserChallengeInfo": {
+  "qo3PECw6": "MissionID",
+  "qdhWF7z9": "ClearInfo",
+  "wf5Toh4k": "ProvisionalClearInfo"
+ },
+ "UserNoticeInfo": {
+  "Gs6BT8n5": "TargetYear",
+  "goAiX84L": "NoticeInfo"
+ },
+ "UserCarryItemInfo": {
+  "jsvoa0I2": "?"
+ },
+ "UserSqexMarketInfo": {
+  "TzvJwA60": "?",
+  "V6wP5opU": "?",
+  "6tSP4s8J": "?",
+  "Yc8Mm6y7": "?"
+ },
+ "UserUnitInfo": {
+  "og2GHy49": "?",
+  "9Tbns0eI": "?",
+  "3HriTp6B": "?",
+  "7wV3QZ80": "?",
+  "B6H34Mea": "?",
+  "X9ABM7En": "?",
+  "em5hx4FX": "?",
+  "L0MX7edB": "?",
+  "o7Ynu1XP": "?",
+  "6tyb58Kc": "?",
+  "Y9H6TWnv": "?",
+  "sa8Ewx3H": "?",
+  "a71oxzCH": "?",
+  "EXf5G3Mk": "?",
+  "xojJ2w0S": "?",
+  "f17L8wuX": "?",
+  "o6m7L38B": "?",
+  "0W93YZvw": "?",
+  "uR70J6Lr": "+0x390",
+  "5giCMUd2": "?",
+  "f8vk4JrD": "?",
+  "4D2uFW0S": "?",
+  "Z06cK4Qi": "?",
+  "9mu4boy7": "?",
+  "C74EmZ1I": "?",
+  "dNuDX96c": "?",
+  "T9Apq5fS": "+0x320",
+  "k9GFaWm1": "?",
+  "AfzP5D0K": "?",
+  "QHFU1k43": "?",
+  "W6XJKdb9": "?"
+ },
+ "UserRecipeBookInfo": {
+  "eAM5B1qt": "?"
+ },
+ "OpeUserUnit": {
+  "og2GHy49": "?"
+ },
+ "UserLevelMst": {
+  "7wV3QZ80": "Level",
+  "B6H34Mea": "Exp",
+  "B6kyCQ9M": "ActionPoint",
+  "Sp8s3BoH": "UnitCnt",
+  "Xek7S1An": "UnitCntExt",
+  "PwzV02Kc": "StorageCnt",
+  "k63IfNAy": "StorageCntExt",
+  "c09QSjKU": "ColosseumOrb",
+  "Q7Lwvb9q": "FriendCnt",
+  "f14WH76D": "FriendCntExt",
+  "ay2D7mA0": "EquipCnt",
+  "z1ehN4mk": "EquipCntExt",
+  "ceL1tE3J": "ItemCnt",
+  "V1ye9G7x": "ItemCntExt",
+  "19ykfMgL": "MateriaCnt",
+  "9fwYE75W": "MateriaCntExt",
+  "Z8hkNpR1": "ImportantCnt",
+  "3GFW75z9": "MatItemCnt",
+  "K3oJ2jwP": "MatItemCntExt",
+  "MIdD8P5W": "VisionCardCnt"
+ },
+ "UserVisionCardDictionary": {
+  "KJv6V7G9": "?"
+ },
+ "UserActualInfo": {
+  "DYTx1Is3": "?",
+  "r21y0YzS": "?",
+  "MBIYc89Q": "?",
+  "Isc1ga3G": "?",
+  "igrz05CY": "?",
+  "9ze0U6kA": "?",
+  "aG6Zpm0y": "?",
+  "b61ICxJk": "?",
+  "nm25NP1Q": "?"
+ },
+ "UserClsmInfo": {
+  "i5pd8xr3": "?"
+ },
+ "UserOptionInfo": {
+  "27RyqAGe": "?",
+  "ayUH8g4q": "?",
+  "0NBjrDw4": "?",
+  "p0bM2ZNi": "?",
+  "bH1T4FLK": "?",
+  "b70zaGxK": "?"
+ },
+ "UserLoginBonusTotalInfo": {
+  "juA0Z4m7": "?",
+  "1ACjIe9S": "?"
+ },
+ "UserMedalExchangeInfo": {
+  "S21FT3L8": "?",
+  "ngQX7a3N": "?"
+ },
+ "UserRbTradePieceInfo": {
+  "CIE1rky2": "BoardGroupId",
+  "6m4Rn5jd": "BoardId",
+  "3qJw1vUG": "PieceInfo"
+ },
+ "UserRbMatchingInfo": {
+  "cw4ho9eY": "?",
+  "P2w9myrI": "?",
+  "fP8Nv0KZ": "?",
+  "IgS2Mi9Y": "?",
+  "Bc43fupe": "?"
+ },
+ "UserRbTradeCompleteInfo": {
+  "CIE1rky2": "BoardGroupId",
+  "N9Aw4kxC": "CompState",
+  "KA68CYFo": "RoundCount"
+ },
+ "UserRbVsInfo": {
+  "uC8E0opI": "?",
+  "Jc4udh7x": "?",
+  "QX42tjRY": "?"
+ },
+ "UserRbInfo": {
+  "UbQ26oH4": "?",
+  "mRY52Tib": "?",
+  "5svT7qLR": "?",
+  "egayI1s4": "?",
+  "p6H4CNw8": "?",
+  "Ka0Pbz5N": "?",
+  "8TStpEr4": "?",
+  "qH5h4GX2": "?",
+  "AU4qRzL9": "?",
+  "F9gxH37C": "?",
+  "52ibRBqw": "?"
+ },
+ "UserUnitSkillSublimationInfo": {
+  "og2GHy49": "?",
+  "1MH7Na23": "?",
+  "6bHxDEL0": "?"
+ },
+ "GrandMissionStatus": {
+  "oz5Vt6AR": "?",
+  "w24kLvE6": "?",
+  "es0Yun3Z": "?"
+ },
+ "GrandMissionCompletion": {
+  "fK3W9qYA": "?",
+  "zF6QIY2r": "?",
+  "V36ygRYs": "?"
+ },
+ "UserBreakThroughTermExeListInfo": {
+  "Lqenh7d2": "?",
+  "u7dM3XwK": "?",
+  "08MuyfqD": "?",
+  "HXc84WT2": "?"
+ },
+ "UserSurvivalInfo": {
+  "pvS5A4kE": "+0x30",
+  "52ibRBqw": "+0x24",
+  "7SPHKY1j": "+0x28",
+  "UbQ26oH4": "+0x2c"
+ },
+ "UserBreakThroughCurrentStatusInfo": {},
+ "SurvivalBattleUnitState": {
+  "3KJpzuC5": "?"
+ },
+ "SurvivalEventInfo": {
+  "pvS5A4kE": "+0x24",
+  "L9IAY8iW": "+0x28",
+  "L84eYzxv": "+0x2c",
+  "uv60hgDW": "+0x30",
+  "pAwU2R6W": "+0x34",
+  "VjJQ51uG": "+0x38",
+  "m8ivD4NX": "+0x50",
+  "BGFw7qi4": "+0x68",
+  "2oL4dNFy": "+0x80",
+  "uwHx3jk0": "+0x98",
+  "XY5ZfS0w": "+0xb0",
+  "0dh7yRIN": "+0xc8",
+  "4yT7FUqj": "+0xe0",
+  "fSxqkF10": "+0xf8",
+  "td06MKEX": "+0xfc",
+  "Z0EN6jSh": "+0x100"
+ },
+ "UserBreakThroughDisabledUnitInfo": {
+  "pvS5A4kE": "+0x28",
+  "L9IAY8iW": "+0x24",
+  "2A6fYiEC": "?",
+  "HXc84WT2": "+0x48"
+ },
+ "UserBreakThroughProgressInfo": {
+  "pvS5A4kE": "+0x28",
+  "L9IAY8iW": "+0x24",
+  "IRca7hx9": "+0x2c",
+  "M43f8qUV": "+0x30",
+  "CMg9aYh2": "+0x34",
+  "ncDi5Hu4": "+0x38",
+  "eGy7QdD1": "+0x3c",
+  "hN57axnr": "+0x40",
+  "Tkeh4Ly5": "+0x44",
+  "8QfZ6NIK": "?",
+  "m3Wghr1j": "+0x60",
+  "Y58ENcB4": "+0x64"
+ },
+ "PrizeTranslatorPointMst": {
+  "d9gKeu0T": "ExchangeId",
+  "7iJpH5zZ": "ItemInfo",
+  "5Fix0IX9": "ExchangeType",
+  "Yc8Mm6y7": "Price",
+  "Hp54A9JM": "ExchangeLimitCount",
+  "Z0EN6jSh": "DispOrder",
+  "T7aEx3Mj": "Desc",
+  "VjJQ51uG": "StartDate",
+  "m8ivD4NX": "EndDate"
+ },
+ "UnitTranslateRateMst": {
+  "ud4xt2Z6": "UnitTranslateRateId",
+  "w84ixWg3": "StartRarity",
+  "m7PJto98": "BaseValue",
+  "VjJQ51uG": "StartDate",
+  "m8ivD4NX": "EndDate",
+  "5Fix0IX9": "TranslateType"
+ },
+ "BeastBoardPieceMst": {
+  "Iwfx42Wo": "+0x2c",
+  "wY0Wj9Bt": "+0x24",
+  "Hxy8VP56": "PieceParam",
+  "5oQ2TBpX": "PieceType",
+  "0A1BkNWb": "+0x38",
+  "9fW0TePj": "Rare",
+  "xFsTMd83": "+0x28",
+  "SVZ3fPh0": "+0x40",
+  "XHEZ47ke": "UnlockCost",
+  "1XRtI2d9": "?"
+ },
+ "BeastMst": {
+  "Iwfx42Wo": "BeastID",
+  "G4L0YIB2": "?",
+  "7h6SJfAH": "BoardId",
+  "cyzug01G": "BeastImage",
+  "79YMZxpD": "ThumImage",
+  "Z0EN6jSh": "Disporder"
+ },
+ "BeastGrowMst": {
+  "aU3o2D4t": "MaxLv",
+  "uk6Wh8mw": "GrowthType",
+  "7wV3QZ80": "Lv",
+  "UjKF93ok": "GrowthRate"
+ },
+ "BeastSkillMst": {
+  "76LymtEu": "?",
+  "G4L0YIB2": "?",
+  "a4hXTIm0": "Target",
+  "oPD4yL58": "TargetRange",
+  "H4zD2IQ5": "Wait",
+  "2kq0BpnD": "ProcessType",
+  "Ha9G5sCS": "ProcessParam",
+  "PI18xnkD": "ProcessFrame",
+  "5A8SmwyC": "EffectFrame",
+  "a9DvZ70c": "?",
+  "0HUPxDf1": "IconId",
+  "t5Q4wZ7v": "EquipCondition",
+  "J35nicFV": "ExecuteType",
+  "yjY4GK3X": "SkillType",
+  "aR5i4ewA": "SkillKind",
+  "Isb1GDe2": "AttackType",
+  "Af2Pc0Jz": "MoveType",
+  "KosY4a18": "CommandType",
+  "Jn6BbR2P": "ElemAtkCsv",
+  "5w1o9DPV": "MotioinType",
+  "q4f9IdMs": "FileInfo",
+  "6uvHX2JG": "?",
+  "KF9Av5yX": "FadeType",
+  "7irj9hAb": "?"
+ },
+ "BeastExpPatternMst": {
+  "0W7g6YXS": "GrowthPatternId",
+  "7wV3QZ80": "Lv",
+  "93fnYUJG": "NeedExp"
+ },
+ "BeastStatusMst": {
+  "Iwfx42Wo": "BeastID",
+  "76LymtEu": "BeastSkillID",
+  "9fW0TePj": "Rare",
+  "aU3o2D4t": "MaxLV",
+  "hn42BL3Q": "?",
+  "D9Nb7jgd": "?",
+  "cyzug01G": "BeastImage",
+  "79YMZxpD": "ThumImage",
+  "5hqFc4ey": "CpId",
+  "0W7g6YXS": "GrowthPatternID",
+  "uk6Wh8mw": "GrowsType",
+  "8y5wdcJS": "?",
+  "em5hx4FX": "?",
+  "L0MX7edB": "?",
+  "o7Ynu1XP": "?",
+  "6tyb58Kc": "?",
+  "Y9H6TWnv": "?",
+  "sa8Ewx3H": "?"
+ },
+ "UserBeastInfo": {
+  "Iwfx42Wo": "+0x68",
+  "9fW0TePj": "Rare",
+  "7wV3QZ80": "Lv",
+  "B6H34Mea": "Exp",
+  "X9ABM7En": "TotalExp",
+  "fh31sk7B": "HP",
+  "PC97pWQj": "MP",
+  "9NBV1XCS": "ATK",
+  "Pn5w9dfh": "DEF",
+  "84FJM3PD": "INT",
+  "41fbhtj2": "MND",
+  "0A1BkNWb": "CP",
+  "HXc84WT2": "ResetCount"
+ },
+ "BeastBoardPieceExtMst": {
+  "Iwfx42Wo": "BeastID",
+  "wY0Wj9Bt": "PieceID",
+  "FsRXaZ45": "OpenCondInfo"
+ },
+ "UserBeastDeckInfo": {
+  "r21y0YzS": "?",
+  "XZ4Kh7Ic": "?"
+ },
+ "UserBeastPieceInfo": {
+  "Iwfx42Wo": "BeastID",
+  "E8WRi1bg": "PieceInfo",
+  "0bMAwC1t": "UnlockPieceInfo"
+ },
+ "UnitExbonusMst": {
+  "L3Nx1Jpb": "UnitExbonusId",
+  "woghJa61": "UnitSeries",
+  "upv38FtD": "StepNum",
+  "xm7c08IS": "RewardType",
+  "xHZj7Va5": "Param",
+  "es0Yun3Z": "RewardCnt"
+ },
+ "UserUnitExbonusInfo": {
+  "og2GHy49": "UserUnitId",
+  "upv38FtD": "StepNum"
+ },
+ "UserUnitExbonusNoticeInfo": {
+  "woghJa61": "UnitSeries",
+  "upv38FtD": "StepNum"
+ },
+ "ExbonusExe": {
+  "og2GHy49": "?",
+  "2RtVPS3b": "?",
+  "UJz5QED2": "?"
+ },
+ "UserUnitExbonusDetailInfo": {
+  "og2GHy49": "UserUnitId",
+  "L3Nx1Jpb": "UnitExbonusId",
+  "Qy5EvcK1": "Possession"
+ },
+ "OpeMailList": {
+  "2BW7YLwg": "?",
+  "sC84jvZH": "?",
+  "mzR39KXj": "?",
+  "TnZ3J4v8": "?"
+ },
+ "HitTypeMst": {
+  "9MTHQq2J": "HitTypeID",
+  "qIy86WvJ": "EffectGroupID",
+  "fVq2Ns0v": "EffectDelayFrame"
+ },
+ "EffectMst": {
+  "h5t4yBm2": "EffectID",
+  "I1B7wNWc": "Type",
+  "2HjxCGo6": "Params",
+  "avX1k34K": "Scale"
+ },
+ "EffectGroupMst": {
+  "qIy86WvJ": "EffectGroupID",
+  "5A8SmwyC": "EffectFrame",
+  "1fVZ3rKd": "SoundFrame",
+  "rPHs9p8F": "ShakeFrame"
+ },
+ "Sacrifice": {
+  "og2GHy49": "+0x28",
+  "ijEey5f7": "+0x40",
+  "tL6G9egd": "+0x48",
+  "1swM3H4T": "+0x60",
+  "T85HmdKB": "+0x78"
+ },
+ "PlaybackSeasonMst": {
+  "2ShgIRU8": "SeasonId",
+  "Z0EN6jSh": "DispOrder",
+  "G4L0YIB2": "?",
+  "0HUPxDf1": "IconId",
+  "juA0Z4m7": "SwitchInfo"
+ },
+ "PlaybackMapMst": {
+  "vG1hSm79": "MapId",
+  "Z0EN6jSh": "DispOrder",
+  "G4L0YIB2": "?",
+  "2ShgIRU8": "SeasonId",
+  "M9mwe2cu": "ChapterId",
+  "0HUPxDf1": "IconId",
+  "juA0Z4m7": "SwitchInfo"
+ },
+ "PlaybackEventMst": {
+  "VMkv7S9R": "EventId",
+  "Z0EN6jSh": "DispOrder",
+  "G4L0YIB2": "?",
+  "89EvGKHx": "TargetType",
+  "6uIYE15X": "TargetId",
+  "ecE8SM2N": "PhaseInfo",
+  "tse2kWp6": "StoryEventInfo",
+  "8aVAUgN5": "SwitchControl",
+  "V2mCH5UR": "BattleScriptInfo",
+  "89mGv1Zx": "BattleFlag",
+  "2ShgIRU8": "SeasonId",
+  "M9mwe2cu": "ChapterId",
+  "vG1hSm79": "MapId",
+  "juA0Z4m7": "SwitchInfo"
+ },
+ "PlaybackChapterMst": {
+  "M9mwe2cu": "ChapterId",
+  "Z0EN6jSh": "DispOrder",
+  "G4L0YIB2": "?",
+  "2ShgIRU8": "SeasonId",
+  "0HUPxDf1": "IconId",
+  "juA0Z4m7": "SwitchInfo"
+ },
+ "FixedPartyMissionMst": {
+  "qo3PECw6": "MissionID",
+  "G4L0YIB2": "Name",
+  "ub7FX4m3": "FixedPartyInfo"
+ },
+ "FixedPartyBeastMst": {
+  "M9QWnjmq": "ID",
+  "G4L0YIB2": "Name",
+  "Iwfx42Wo": "BeastID",
+  "7wV3QZ80": "Lv",
+  "9fW0TePj": "Rarity",
+  "4HtPJZth": "BoardInfo"
+ },
+ "FixedPartyUnitMst": {
+  "8xgqZAJg": "ID",
+  "G4L0YIB2": "Name",
+  "3HriTp6B": "UnitID",
+  "10fNKueF": "Level",
+  "ukQ2MjQD": "EnhancementRate",
+  "mpLMdraa": "LbLevel",
+  "93Y6evuT": "EquipInfo",
+  "80NUYFMJ": "MateriaInfo"
+ },
+ "StoryMst": {
+  "0J2VIT8w": "StoryId",
+  "G4L0YIB2": "?"
+ },
+ "StorySubMst": {
+  "6a9TDRcj": "StorySubId",
+  "G4L0YIB2": "?",
+  "0J2VIT8w": "StoryId",
+  "rWHv2j8t": "StoryNo",
+  "Lxj5u3WB": "LocationType",
+  "6uIYE15X": "TargetId",
+  "juA0Z4m7": "SwitchInfo",
+  "dIPkNn61": "OpenSwitch"
+ },
+ "ParadeRankingListInfo": {
+  "3HbFrqo5": "?",
+  "8s9wNSpd": "?",
+  "8KeaC5Bx": "?"
+ },
+ "ParadeWinningResultInfo": {
+  "RdV4nK8w": "+0x24",
+  "7HSK9eBV": "+0x28",
+  "3F0ci9dV": "+0x2c",
+  "r64cDfnp": "+0x30",
+  "vm3YsP7G": "+0x34"
+ },
+ "RoyalParadeEntryInfo": {
+  "uv60hgDW": "?",
+  "G06ikrcL": "?"
+ },
+ "ParadeEventInfo": {
+  "L84eYzxv": "+0x24",
+  "uv60hgDW": "+0xf4",
+  "D1GdY4Vh": "+0x28",
+  "VjJQ51uG": "+0x30",
+  "m8ivD4NX": "+0x48",
+  "BGFw7qi4": "+0x60",
+  "2oL4dNFy": "+0x78",
+  "uwHx3jk0": "+0x90",
+  "XY5ZfS0w": "+0xa8",
+  "0dh7yRIN": "+0xc0",
+  "4yT7FUqj": "+0xd8",
+  "td06MKEX": "+0xf0",
+  "7DTnc2Lt": "+0x118",
+  "aQt4kJR0": "+0x100",
+  "xHZj7Va5": "+0x148",
+  "AH3IdX98": "+0x130",
+  "RdV4nK8w": "+0xf8",
+  "1rGSX6Du": "+0x160"
+ },
+ "MonthlyPassMst": {
+  "1FoP5GEg": "MonthlyPassId",
+  "G4L0YIB2": "Name",
+  "k8PNGoZ2": "ValidDayCount",
+  "HAmy2f6N": "ContinuousDayCount",
+  "nv1Ua2ik": "PassType",
+  "X1IuZnj2": "GachaId",
+  "deDr9L46": "SpecialLoginBonusId",
+  "IJNX76G0": "ContinuousSpecialLoginBonusId",
+  "ghumw46K": "ContinuousCount",
+  "qo3PECw6": "MissionIds",
+  "yn38A09g": "AddFriendLv",
+  "br61hsM7": "BannerImage",
+  "T7aEx3Mj": "ExplainShort",
+  "VC9F3eJn": "ExplainLong"
+ },
+ "UserMonthlyPassInfo": {
+  "bDkyU30R": "UserMonthlyPassId",
+  "9Tbns0eI": "UserId",
+  "1FoP5GEg": "MonthlyPassMstId",
+  "Tx6MGkJ1": "StartDate",
+  "2CL6pZmE": "EndDate",
+  "ghumw46K": "ContinuesCount"
+ },
+ "EquipGrowEventInfo": {
+  "h3N2ZU5Q": "?",
+  "1Zsh27mS": "?",
+  "J1YX9kmM": "?",
+  "aXqD3i9J": "?",
+  "qhMKRz81": "?",
+  "7iJpH5zZ": "?",
+  "93Y6evuT": "?"
+ },
+ "EquipGrowCurrentStatus": {
+  "3KJpzuC5": "?",
+  "PH7Hg4Zh": "?"
+ },
+ "UserEquipGrowRewardItemInfo": {
+  "7WKI46jg": "?",
+  "t6d2jo8h": "?"
+ },
+ "UserCustomEquipItemInfo": {
+  "XjLm3Y0r": "?",
+  "J1YX9kmM": "BaseItemId",
+  "nM63Zvtp": "?",
+  "2p9qywBL": "?",
+  "cEVau7d8": "?"
+ },
+ "EquipGrowStatusInfo": {
+  "ah9URJd7": "State",
+  "cEVau7d8": "IsAbilityFixed"
+ },
+ "WebEventMst": {
+  "15Y3fBmF": "?",
+  "nsD8jIq6": "?"
+ },
+ "ClsmResumeInfo": {
+  "n1R4BpZY": "?",
+  "i5pd8xr3": "?",
+  "LiQ36UFf": "?"
+ },
+ "UserClsmBattleInfo": {
+  "n1R4BpZY": "ClsmBattleId",
+  "i5pd8xr3": "ClsmProgressId",
+  "LiQ36UFf": "ClsmRoundId",
+  "JV8AIH3n": "GroupType",
+  "2fY1IomW": "BattleGroupId",
+  "gb7AyuM3": "BeforeRoundPoint",
+  "QxW6NpJ3": "WinRoundPoint",
+  "Zv7wzi36": "LoseRoundPoint"
+ },
+ "ClsmGradeMst": {
+  "3JuUWi4x": "ClsmGradeId",
+  "G4L0YIB2": "?",
+  "0HUPxDf1": "IconId"
+ },
+ "ClsmRankMst": {
+  "iI7ePy3B": "ClsmRankId",
+  "G4L0YIB2": "Name",
+  "6aQ7brZM": "IconLId",
+  "e0vAMky4": "IconMId",
+  "7x1wHnQD": "IconSId"
+ },
+ "ClsmProgressMst": {
+  "i5pd8xr3": "ClsmProgressId",
+  "3JuUWi4x": "ClsmGradeId",
+  "iI7ePy3B": "ClsmRankId",
+  "LiQ36UFf": "ClsmRoundId",
+  "ewPqs8h6": "NextClsmProgressId"
+ },
+ "ClsmRoundMst": {
+  "LiQ36UFf": "ClsmRoundId",
+  "G4L0YIB2": "Name",
+  "xDm19iGS": "ColosseumOrbPoint",
+  "sCd0L6Ka": "NeedRoundPoint",
+  "1x4bG2J8": "FirstRewardInfo",
+  "dX6cor8j": "RewardInfo",
+  "0HUPxDf1": "IconId",
+  "7x1wHnQD": "IconSId"
+ },
+ "UserClsmProgressInfo": {
+  "i5pd8xr3": "ClsmProgressId",
+  "4jbAtD7f": "RoundPoint",
+  "Bi5akb1o": "BattleCount",
+  "Wdr3T4pe": "BattleWinCount",
+  "qBYxcC92": "BossBattleWinCount",
+  "JV8AIH3n": "GroupType",
+  "2fY1IomW": "BattleGroupId",
+  "g35y6a4N": "EnemyInfo",
+  "G4L0YIB2": "?",
+  "6w4xiIsS": "BattleBgmResourceId",
+  "DYTx1Is3": "BattleBgId"
+ },
+ "BaseMergeInfo": {
+  "HpL3FM4V": "?"
+ },
+ "ImportantItemMst": {
+  "2dfixko3": "+0x24",
+  "G4L0YIB2": "?",
+  "Z0EN6jSh": "+0x44",
+  "9J6uRe8f": "+0x40",
+  "0HUPxDf1": "+0x48",
+  "Do3sv8yH": "PossessionLimit",
+  "25oxcKwN": "?"
+ },
+ "EmblemMst": {
+  "0w6XzofV": "+0x24",
+  "G4L0YIB2": "?",
+  "T7aEx3Mj": "?",
+  "Z0EN6jSh": "+0x44",
+  "0HUPxDf1": "+0x48"
+ },
+ "OpeMateriaFavorite": {
+  "8UJhyb4u": "?",
+  "85HUgcbK": "?"
+ },
+ "RecipeBookMst": {
+  "staFu8U1": "+0x24",
+  "G4L0YIB2": "?",
+  "Z0EN6jSh": "+0x44",
+  "gJf3zp8a": "+0x5c",
+  "m23vY65S": "+0x58",
+  "7UR4J2SE": "+0x54",
+  "A86KwrGh": "?",
+  "8Qt4Ccew": "?"
+ },
+ "SearchGetItemInfo": {
+  "tL6G9egd": "?",
+  "EaQgN15c": "?"
+ },
+ "OpeEquipItemFavorite": {
+  "I3FUD4Mt": "?",
+  "aME25KS0": "?",
+  "DWJ3P8cg": "?",
+  "Exp2A1u7": "?"
+ },
+ "MateriaMst": {
+  "H5jBL0Vf": "+0x24",
+  "G4L0YIB2": "?",
+  "52KBR9qV": "?",
+  "Z0EN6jSh": "+0x44",
+  "6m9jvhMF": "?",
+  "9J6uRe8f": "+0x40",
+  "GiBvPK84": "+0x68",
+  "t42Xb3jV": "+0x80",
+  "bz6RS3pI": "+0x50",
+  "E61qF5Lp": "+0x54",
+  "0HUPxDf1": "+0x48",
+  "m23vY65S": "+0x58",
+  "QLfe23bu": "+0x5c",
+  "g5bs7Y4j": "EquipSlotType",
+  "A86KwrGh": "?"
+ },
+ "EquipItemMst": {
+  "J1YX9kmM": "+0x24",
+  "G4L0YIB2": "?",
+  "52KBR9qV": "?",
+  "Z0EN6jSh": "+0x44",
+  "znGsI4f8": "EquipType",
+  "8DZGF4Nn": "EquipCategory",
+  "fh31sk7B": "Hp",
+  "PC97pWQj": "Mp",
+  "9NBV1XCS": "Atk",
+  "Pn5w9dfh": "Def",
+  "84FJM3PD": "Intl",
+  "T8xMDAZ4": "Mnd",
+  "ECbv61DK": "?",
+  "74dTs6k1": "BreakAtk",
+  "9J6uRe8f": "+0x40",
+  "Jn6BbR2P": "?",
+  "SxREt1M0": "?",
+  "hn42BL3Q": "?",
+  "D9Nb7jgd": "?",
+  "GiBvPK84": "+0x68",
+  "t42Xb3jV": "+0x80",
+  "5Sx0haBw": "InvokeMagic",
+  "82PrpZU6": "InvokeAbility",
+  "t5Q4wZ7v": "EquipCondition",
+  "bz6RS3pI": "+0x50",
+  "E61qF5Lp": "+0x54",
+  "0HUPxDf1": "+0x48",
+  "fUnkv59o": "EquipFeature",
+  "A86KwrGh": "?",
+  "Q1qLbx93": "MagicDamageCut",
+  "f67khsQZ": "PhysicsDamgeCut",
+  "zPu2iUK8": "SpResist",
+  "Y9Vz8WNH": "SpResistReverse",
+  "u2I6pR9T": "?",
+  "m23vY65S": "+0x58",
+  "QLfe23bu": "+0x5c",
+  "uj0xM8dH": "AwakeLv"
+ },
+ "ItemMst": {
+  "tL6G9egd": "+0x24",
+  "G4L0YIB2": "?",
+  "52KBR9qV": "?",
+  "Z0EN6jSh": "+0x44",
+  "bz6RS3pI": "+0x50",
+  "E61qF5Lp": "+0x54",
+  "m23vY65S": "+0x58",
+  "9J6uRe8f": "+0x40",
+  "DnCP52Jk": "CarryMaxNum",
+  "2kq0BpnD": "ProcessID",
+  "Ha9G5sCS": "ProcessParam",
+  "0HUPxDf1": "+0x48",
+  "H27Vr9UD": "Category",
+  "a4hXTIm0": "Target",
+  "oPD4yL58": "TargetRange",
+  "QLfe23bu": "+0x5c",
+  "s98Ku6GP": "BattleEffect",
+  "T9HbA3g6": "FieldEffect",
+  "2odVXyT8": "UseType",
+  "A86KwrGh": "?",
+  "u2I6pR9T": "?",
+  "AegvG91P": "UseCase",
+  "pv9q8khF": "UseWay"
+ },
+ "MateriaLimitMst": {
+  "H5jBL0Vf": "?",
+  "cNSmWmn1": "?"
+ },
+ "UserEquipItemFavorite": {
+  "J1YX9kmM": "?",
+  "XjLm3Y0r": "?",
+  "zF6QIY2r": "?"
+ },
+ "UserMateriaFavorite": {
+  "H5jBL0Vf": "?",
+  "zF6QIY2r": "?"
+ },
+ "ItemExtBeastMst": {
+  "tL6G9egd": "ItemId",
+  "B6H34Mea": "Exp",
+  "0A1BkNWb": "Cp",
+  "Mnm4UZT9": "ExpRate",
+  "Z0EN6jSh": "Disp"
+ },
+ "OpeSpLoginBonusUpdate": {
+  "68Vn2FrK": "?",
+  "fHSZ74Qm": "?"
+ },
+ "SpecialLoginBonusRewardMst": {
+  "deDr9L46": "Id",
+  "FXAYo1p5": "RewardIndex",
+  "dX6cor8j": "RewardInfo",
+  "FcdAf60M": "RewardComment",
+  "M2Yz8WD5": "ListComment",
+  "Q5vfBq03": "FeaturedRewardFlg"
+ },
+ "OpeLoginBonusUpdate": {
+  "68Vn2FrK": "?",
+  "cksL9bW8": "?",
+  "fHSZ74Qm": "?"
+ },
+ "ComebackLoginBonusMst": {
+  "bCKZg7bf": "Id",
+  "prfNIViW": "TierId",
+  "ip94Nqb7": "MinRank",
+  "XM4Ca3PF": "MaxRank",
+  "dX6cor8j": "RewardInfo",
+  "6tSP4s8J": "State",
+  "0HJs6nFe": "CreatedDate",
+  "N2PkD9sy": "UpdatedDate"
+ },
+ "LoginBonusMst": {
+  "a3ZcU6gv": "LoginBonusId",
+  "IFQ70DYS": "StartYMD",
+  "c46Ayz8I": "EndYMD",
+  "dX6cor8j": "RewardInfo",
+  "VC9F3eJn": "RewardComment"
+ },
+ "SpecialLoginBonusMst": {
+  "deDr9L46": "RewardType",
+  "xm7c08IS": "RewardType",
+  "89EvGKHx": "StartYMD",
+  "IFQ70DYS": "StartYMD",
+  "c46Ayz8I": "EndYMD",
+  "4yT7FUqj": "?",
+  "IS4s7uYk": "?"
+ },
+ "OpeClbLoginBonusUpdate": {
+  "bCKZg7bf": "?",
+  "prfNIViW": "?",
+  "uJK9ac2V": "?"
+ },
+ "OpeComebackLoginBonusInfo": {
+  "6tSP4s8J": "?"
+ },
+ "LoginBonusTotalRewardMst": {
+  "M1nFiTG2": "RewardId",
+  "7oUX6QZK": "Day",
+  "dX6cor8j": "RewardInfo",
+  "QLfe23bu": "SwitchIndex",
+  "FcdAf60M": "RewardComment",
+  "M2Yz8WD5": "ListComment"
+ },
+ "sgComebackQuestInfo": {
+  "6tSP4s8J": "?",
+  "VjJQ51uG": "?",
+  "m8ivD4NX": "?"
+ },
+ "sgComebackQuestMst": {
+  "ElOXu3qi": "+0x24",
+  "zF6QIY2r": "+0x28",
+  "G4L0YIB2": "?",
+  "Z0EN6jSh": "+0x30",
+  "oz5Vt6AR": "+0x38",
+  "dX6cor8j": "+0x40",
+  "YtNcg3E3": "+0x58"
+ },
+ "sgComebackQuestGroupMst": {
+  "MqUuo1XR": "ComebackId",
+  "zF6QIY2r": "GroupId",
+  "zpbbqkVv": "PopupId",
+  "0HJs6nFe": "CreatedDate",
+  "N2PkD9sy": "UpdatedDate"
+ },
+ "OpeFriendInfo": {
+  "0j67QHm1": "?",
+  "0NVFk2fD": "?",
+  "H4zD2IQ5": "?",
+  "null": "?"
+ },
+ "TfaEventInfo": {
+  "L84eYzxv": "?",
+  "pvS5A4kE": "?",
+  "U9iHsau3": "?",
+  "9gAL7Bur": "?",
+  "VjJQ51uG": "?",
+  "m8ivD4NX": "?",
+  "BGFw7qi4": "?",
+  "2oL4dNFy": "?",
+  "uwHx3jk0": "?",
+  "XY5ZfS0w": "?",
+  "enkCGfPT": "?",
+  "CTnSr2yb": "?",
+  "RdD05iaE": "?",
+  "SM7fdQe1": "?",
+  "lJLXlueo": "?"
+ },
+ "TfaUserBlacklistInfo": {
+  "3JND4wjr": "?"
+ },
+ "TfaUserArchiveInfo": {
+  "9Tbns0eI": "?",
+  "L9IAY8iW": "?",
+  "qo3PECw6": "?",
+  "pvS5A4kE": "?",
+  "6DuiWx05": "?",
+  "7HSK9eBV": "?",
+  "cH15BhQ0": "?",
+  "qf9S3TLg": "?",
+  "wF5Ac6ey": "?",
+  "km0aS4b1": "?",
+  "Apfj8IT2": "?",
+  "6d9x1vIU": "?",
+  "5EWcu4M8": "?",
+  "UTRQvH1q": "?",
+  "SM7fdQe1": "?",
+  "BBNgJ3OB": "?",
+  "8jlksFkb": "?",
+  "oTkEXt1u": "?",
+  "lFPpGAYz": "?"
+ },
+ "TfaUserBonusRewardInfo": {
+  "mXQWZ5Ql": "?",
+  "DYTF1BrY": "?",
+  "IX1hKI6g": "?",
+  "bcd49985": "?"
+ },
+ "TfaRankingInfoList": {
+  "3HbFrqo5": "?",
+  "8s9wNSpd": "?",
+  "Xxt958vC": "?",
+  "52ibRBqw": "?",
+  "23qt9g1x": "?",
+  "UbQ26oH4": "?",
+  "cH15BhQ0": "?",
+  "8jlksFkb": "?",
+  "oTkEXt1u": "?",
+  "lFPpGAYz": "?",
+  "7dkQA0K4": "?",
+  "wF5Ac6ey": "?",
+  "ZNunWB3u": "?",
+  "UijrbCse": "?",
+  "i1kVPwjL": "?"
+ },
+ "TfaRankingDetail": {
+  "UbQ26oH4": "?",
+  "cH15BhQ0": "?",
+  "8jlksFkb": "?",
+  "oTkEXt1u": "?",
+  "lFPpGAYz": "?",
+  "7dkQA0K4": "?",
+  "wF5Ac6ey": "?",
+  "ZNunWB3u": "?",
+  "UijrbCse": "?",
+  "i1kVPwjL": "?"
+ },
+ "TfaBonusRewardInfo": {
+  "Nmcx68HU": "?",
+  "k5Oa5kC0": "?",
+  "mXQWZ5Ql": "?"
+ },
+ "TfaStatusInfo": {
+  "dc10ae96": "?",
+  "cEVau7d8": "?"
+ },
+ "MyCardInfo": {
+  "Wuj5QJUS": "?",
+  "JtXc2GAG": "?"
+ },
+ "MyCardMst": {
+  "TzvJwA60": "?",
+  "97oH4nkU": "?",
+  "fVoSEMo6": "?"
+ },
+ "OpeUnitStorageUpdate": {},
+ "VisionCardLvAcquireMst": {
+  "5giCMUd2": "VisionCardId",
+  "7wV3QZ80": "Lv",
+  "i6kc1jN0": "MagicInfo",
+  "1Zsh27mS": "AbilityInfo",
+  "4JZgSr3A": "AbilityGroupId"
+ },
+ "VisionCardMix": {
+  "gXb32xzQ": "?",
+  "iUeA3z71": "?",
+  "7UR4J2SE": "?",
+  "B6H34Mea": "?",
+  "1dT7ha9H": "?",
+  "Wpro0aE7": "?"
+ },
+ "VisionCardExplainMst": {
+  "5giCMUd2": "?",
+  "T7aEx3Mj": "?",
+  "VC9F3eJn": "?",
+  "nQ1iAGf3": "?",
+  "79YMZxpD": "?",
+  "SAh4cnW2": "?",
+  "J5QKLzW7": "?",
+  "fYhnz5N9": "?",
+  "ShTbN3q9": "?",
+  "BGWpF0i2": "?",
+  "LwS0a8xn": "?",
+  "MkrpdP61": "?",
+  "Y4PER0gB": "?",
+  "1ux5sP4L": "?"
+ },
+ "VisionCardAbilityGroupMst": {
+  "4JZgSr3A": "AbilityGroupId",
+  "yjY4GK3X": "SkillType",
+  "hxu12ZFS": "BeforeTargetId",
+  "Q1n9iYgz": "AfterTargetId",
+  "oV3yjI6u": "BeforeSublimationExplain",
+  "47s39AqP": "AfterSublimationExplain"
+ },
+ "OpeVisionCardFavorite": {
+  "E0zptv3J": "?",
+  "N4ikBXn9": "?"
+ },
+ "VisionCardExpPatternMst": {
+  "0W7g6YXS": "PatternID",
+  "7wV3QZ80": "Lv",
+  "93fnYUJG": "NeedExp"
+ },
+ "UserVisionCardInfo": {
+  "5giCMUd2": "?",
+  "gXb32xzQ": "?",
+  "B6H34Mea": "?",
+  "X9ABM7En": "?",
+  "7wV3QZ80": "?",
+  "0W93YZvw": "?",
+  "uR70J6Lr": "?",
+  "8zE6w9RP": "?"
+ },
+ "VisionCardGrowMst": {
+  "aU3o2D4t": "?",
+  "uk6Wh8mw": "?",
+  "7wV3QZ80": "?",
+  "UjKF93ok": "?"
+ },
+ "VisionCardAbilityActCondMst": {
+  "5giCMUd2": "+0x40",
+  "a4hXTIm0": "?",
+  "9qQg2zjH": "?",
+  "6uvHX2JG": "Description",
+  "YWF08vZS": "+0x44"
+ },
+ "VisionCardMst": {
+  "5giCMUd2": "?",
+  "G4L0YIB2": "?",
+  "9fW0TePj": "?",
+  "taQ69cIx": "?",
+  "efb6J8AZ": "?",
+  "aU3o2D4t": "?",
+  "0W7g6YXS": "?",
+  "uk6Wh8mw": "?",
+  "em5hx4FX": "?",
+  "L0MX7edB": "?",
+  "o7Ynu1XP": "?",
+  "6tyb58Kc": "?",
+  "Y9H6TWnv": "?",
+  "sa8Ewx3H": "?",
+  "hn42BL3Q": "?",
+  "D9Nb7jgd": "?",
+  "Q1qLbx93": "?",
+  "f67khsQZ": "?",
+  "zPu2iUK8": "?",
+  "Y9Vz8WNH": "?",
+  "u18nfD7p": "?",
+  "Z0EN6jSh": "?",
+  "0W93YZvw": "?",
+  "A86KwrGh": "?",
+  "cnLF6Cz1": "?",
+  "QLfe23bu": "?",
+  "N85uJT1d": "?",
+  "Y2X8d5R7": "?",
+  "2odVXyT8": "?",
+  "8s9wNSpd": "?"
+ },
+ "DailyQuestInfo": {
+  "9vmYua2D": "?",
+  "nYD7LvSG": "?",
+  "tzCNMJ87": "?",
+  "GfQmi4h5": "?",
+  "L4vx6m3T": "?"
+ },
+ "DailyQuestMst": {
+  "nYD7LvSG": "?",
+  "M9f3P48S": "?",
+  "ZLuw4DLa": "?",
+  "XCD3VwHk": "?",
+  "97CxqAgk": "?",
+  "G4L0YIB2": "?",
+  "dX6cor8j": "?",
+  "56rsqHAp": "?",
+  "3cEGYLhA": "?"
+ },
+ "AwardTypeMst": {
+  "eWr43kD0": "AwardTypeId",
+  "G4L0YIB2": "?",
+  "Z0EN6jSh": "Disporder"
+ },
+ "AwardMst": {
+  "ds08vefa": "AwardId",
+  "G4L0YIB2": "?",
+  "eWr43kD0": "AwardTypeId",
+  "0HUPxDf1": "IconId",
+  "Z0EN6jSh": "DispOrder"
+ },
+ "RankUpRewardMst": {
+  "ZKP5v7e1": "UserRank",
+  "HVN08nUA": "RankUpRewardType",
+  "dIPkNn61": "OpenSwitch",
+  "7E0TQLJW": "PopupSwitch",
+  "4yT7FUqj": "BannerInfo"
+ },
+ "RateAppReward": {
+  "YBRCsoxu": "?"
+ },
+ "Signature": {
+  "qrVcDe48": "?"
+ },
+ "sgEmblemMilestoneInfo": {
+  "sVhVVRu8": "MilestoneId",
+  "VjJQ51uG": "StartDate",
+  "m8ivD4NX": "EndDate"
+ },
+ "sgUserEmblemWeeklyInfo": {
+  "sVhVVRu8": "MilestoneId",
+  "oz5Vt6AR": "ProgressValue",
+  "Ag8bisM0": "IsCleared"
+ },
+ "sgUserEmblemMonthlyInfo": {
+  "a75e27e0": "MonthlyCampaignId",
+  "HBeUpWRe": "CampaignTotalToken",
+  "EzXXHtTY": "BundleId",
+  "LeSXDwwn": "EmblemPassStatus",
+  "br61hsM7": "BannerImage",
+  "CPf4J1yw": "Persistence",
+  "QvqubbO7": "DisplayOrder",
+  "VjJQ51uG": "StartDate",
+  "m8ivD4NX": "EndDate"
+ },
+ "UserAllianceDeckInfo": {
+  "xBi3L6yR": "?",
+  "52W9gGbR": "?",
+  "XZ4Kh7Ic": "?",
+  "93Y6evuT": "?",
+  "80NUYFMJ": "?",
+  "nQ1iAGf3": "?",
+  "w1JG7i9j": "?",
+  "2c8nqLrM": "?"
+ },
+ "SeasonEventAbilityMst": {
+  "3rXE9wdp": "SeasonEventAbilityId",
+  "G4L0YIB2": "?",
+  "7WYvz1Ep": "SeasonEventAbilityType",
+  "25oxcKwN": "TargetParam"
+ },
+ "SeasonEventMessageMst": {
+  "pvS5A4kE": "SeasonEventId",
+  "8s9wNSpd": "DispType",
+  "Wk1v6upb": "Message"
+ },
+ "SeasonEventMst": {
+  "pvS5A4kE": "SeasonEventId",
+  "G4L0YIB2": "?",
+  "f15LmK2t": "EventType",
+  "6uvHX2JG": "?",
+  "Z0EN6jSh": "DispOrder"
+ },
+ "SeasonEventGroupMst": {
+  "42B7MGIU": "SeasonEventGroupId",
+  "pvS5A4kE": "SeasonEventId",
+  "89EvGKHx": "TargetType",
+  "6uIYE15X": "TargetId"
+ },
+ "SeasonEventRewardMst": {
+  "rYGk3Q7t": "SeasonEventRewardId",
+  "pvS5A4kE": "SeasonEventId",
+  "1UB3Hqfc": "ClearPoint",
+  "dX6cor8j": "RewardInfo",
+  "Nmcx68HU": "DispFlg"
+ },
+ "SeasonEventGroupAbilityMst": {
+  "42B7MGIU": "SeasonEventGroupId",
+  "6W7n8ryb": "TargetType1",
+  "86JmXL41": "TargetId1",
+  "b79qc2Uu": "TargetType2",
+  "4z5vDrRK": "TargetId2",
+  "peF96w8R": "TargetFlg2",
+  "0H8s6SnP": "DispFlg",
+  "1G6xjYvf": "SeasonEventAbilityIdList"
+ },
+ "SeasonEventAbilityTypeMst": {
+  "7WYvz1Ep": "SeasonEventAbilityType",
+  "G4L0YIB2": "?",
+  "6uvHX2JG": "?",
+  "uHG25vSN": "TargetGroup",
+  "89EvGKHx": "TargetType",
+  "YM5b90qZ": "ParamLimit"
+ },
+ "SeasonEventScheduleMst": {
+  "L9IAY8iW": "ScheduleId",
+  "G4L0YIB2": "Name",
+  "pvS5A4kE": "SeasonEventId",
+  "VjJQ51uG": "StartDate",
+  "m8ivD4NX": "EndDate",
+  "xBi3L6yR": "PartyType",
+  "RdV4nK8w": "EventSubType"
+ },
+ "GiftMst": {
+  "Utx8P1Qo": "GiftID",
+  "YWF08vZS": "ItemType",
+  "6uIYE15X": "TargetID",
+  "Qy5EvcK1": "Num",
+  "8DZfvju4": "GiftType",
+  "VjJQ51uG": "StartDate",
+  "m8ivD4NX": "EndDate"
+ },
+ "UserGiftInfo": {
+  "2HqjK1F7": "GiftSendId",
+  "f5LHNT4v": "SendDate",
+  "m94IYp6a": "FriendIdFrom",
+  "9WsTg26F": "UnitIdFrom",
+  "AJGfV35v": "HandleNameFrom",
+  "QSf4NDq3": "TeamLvFrom",
+  "wjX34YxG": "UnitLvFrom",
+  "bUfq8BJ3": "FriendIdTo",
+  "Igd28KXq": "ReceiveState",
+  "jsvoa0I2": "GiftInfo",
+  "n69quiCJ": "PlayerEmblemId",
+  "vs48LZrt": "PlayerFrameType"
+ },
+ "TowerEventInfo": {
+  "uv60hgDW": "?",
+  "VjJQ51uG": "?",
+  "m8ivD4NX": "?"
+ },
+ "Body": {
+  "qrVcDe48": "?"
+ },
+ "QuestMst": {
+  "Z34jU7ue": "QuestId",
+  "AgoB52Ey": "QuestType",
+  "G4L0YIB2": "?",
+  "96ej0dxb": "?",
+  "juA0Z4m7": "SwitchInfo",
+  "dIPkNn61": "OpenSwitch",
+  "Qvb5N1WT": "ClientNpcId",
+  "Lxj5u3WB": "MapType",
+  "6uIYE15X": "MapId",
+  "dX6cor8j": "RewardInfo",
+  "Z0EN6jSh": "DispOrder",
+  "rFd5CiV2": "Visible"
+ },
+ "MissionIncreaseMst": {
+  "1yTQraE9": "?",
+  "9Ahc8Vqn": "?",
+  "nh21jg7C": "?",
+  "cF9eqLj0": "?",
+  "jsE5um2U": "?",
+  "6xmJg7UE": "?",
+  "a6pgSY51": "?",
+  "FHj4e2Y5": "?",
+  "o4Kh5ZRV": "?",
+  "7dkQA0K4": "?",
+  "Mwjrod48": "?",
+  "LmBk34gA": "?",
+  "W7owu0kp": "?"
+ },
+ "DungeonResourceLoadMst": {
+  "6uIYE15X": "TargetID",
+  "0G7J2vfD": "Progress",
+  "dX0SkK3j": "ResourceType",
+  "pJ56sAEo": "FileList"
+ },
+ "MapRouteMst": {
+  "AVE2m0TD": "?",
+  "5BD2EqeT": "?",
+  "5IscaBG0": "?",
+  "qjm4I3WR": "?"
+ },
+ "MapObjectMst": {
+  "0KuEZj4h": "MapObjId",
+  "G4L0YIB2": "?",
+  "89EvGKHx": "TargetType",
+  "25oxcKwN": "TargetParam"
+ },
+ "MapExtResourceMst": {
+  "Lxj5u3WB": "?",
+  "6uIYE15X": "?",
+  "a3u6d1re": "?",
+  "ECcDwp14": "?",
+  "Y4PER0gB": "?"
+ },
+ "LandMst": {
+  "Esxe71j3": "LandId",
+  "G4L0YIB2": "?",
+  "Z0EN6jSh": "DispOrder",
+  "9Pb24aSy": "WorldId",
+  "juA0Z4m7": "SwitchInfo",
+  "7DTnc2Lt": "?",
+  "bgo1wq3u": "LabelPos",
+  "zZSYR47r": "NextLabelPos",
+  "6J57toUs": "TouchRect",
+  "KE63ucNx": "ScrollField",
+  "wHeJE47A": "AnimeName",
+  "BjJ57uNX": "AnimePos",
+  "U9hr20s7": "EffectSwitchInfo",
+  "zV94roRu": "IconImageInfo",
+  "oaM9nf31": "IconPos"
+ },
+ "AreaMst": {
+  "uv60hgDW": "AreaID",
+  "G4L0YIB2": "?",
+  "Z0EN6jSh": "DispOrder",
+  "9Pb24aSy": "WorldID",
+  "Esxe71j3": "LandID",
+  "juA0Z4m7": "SwitchInfo",
+  "7DTnc2Lt": "?",
+  "bgo1wq3u": "LabelPos",
+  "zZSYR47r": "NextLabelPos",
+  "6J57toUs": "TouchRect",
+  "KE63ucNx": "ScrollField",
+  "89LXCa5K": "ImageLine",
+  "0HUPxDf1": "IconId",
+  "BjJ57uNX": "AnimePos",
+  "U9hr20s7": "EffectSwitchInfo",
+  "Dc5w1Yda": "?",
+  "rYTn12Fa": "?",
+  "wHeJE47A": "?",
+  "q4f9IdMs": "?",
+  "RB8zTc9G": "?"
+ },
+ "FootPrintMst": {
+  "mJjnb8Q3": "FootPrintID",
+  "89EvGKHx": "Type",
+  "25oxcKwN": "?"
+ },
+ "DungeonBonusMst": {
+  "T4uD8Lvk": "DungeonBonusId",
+  "U9iHsau3": "DungeonId",
+  "f5De4ZpL": "StartDate",
+  "qpUQ7cE8": "EndDate",
+  "72aQA9wx": "BonusType",
+  "Wn03VJXT": "BonusParam"
+ },
+ "VariableStoreScheduleInfo": {
+  "Z20mNDvL": "StoreId",
+  "G4L0YIB2": "Name",
+  "za2xsDj5": "VariableStoreId",
+  "w7VR6ypY": "Priority",
+  "VjJQ51uG": "StartTime",
+  "m8ivD4NX": "EndTime",
+  "suR36Jpm": "?",
+  "89YmCAzo": "WelcomeComment",
+  "0euar5mZ": "ThanksComment",
+  "7Vsr6DXp": "OutOfPeriodComment"
+ },
+ "StrongBoxMst": {
+  "IXxi7Z8A": "?",
+  "wEofF38K": "?",
+  "XPd8xR29": "?",
+  "dIPkNn61": "?",
+  "8aVAUgN5": "?"
+ },
+ "MapEventMst": {
+  "Lxj5u3WB": "LocationType",
+  "6uIYE15X": "TargetId",
+  "XFh30CkV": "EventTiming",
+  "q4f9IdMs": "FileInfo",
+  "4SWuwc0M": "StoryEventId",
+  "juA0Z4m7": "SwitchInfo",
+  "dIPkNn61": "OpenSwitch",
+  "4y5bgdms": "ReturnType"
+ },
+ "WorldMst": {
+  "9Pb24aSy": "WorldId",
+  "G4L0YIB2": "?",
+  "dw2nvP3r": "WorldType",
+  "juA0Z4m7": "SwitchInfo",
+  "7DTnc2Lt": "?",
+  "Z0EN6jSh": "DispOrder",
+  "0eSA5v2a": "DispFlg",
+  "xwMs8Cj4": "ReleaseDate",
+  "6RowZDu0": "ButtonImage",
+  "KE63ucNx": "ScrollField",
+  "y4CivAE8": "WorldChangeSwitchInfo",
+  "TUL0Ra83": "WorldInciteSwitchInfo",
+  "UW7j6fCD": "SpChallengeGroupId"
+ },
+ "TimeLimitSpDungeonCondMst": {
+  "qnUhs32P": "EventType",
+  "uv60hgDW": "AreaId",
+  "U9iHsau3": "DungeonId",
+  "qo3PECw6": "MissionId",
+  "G4L0YIB2": "Name",
+  "w7VR6ypY": "Priority",
+  "Z0EN6jSh": "DispOrder",
+  "4yT7FUqj": "BannerInfo",
+  "7JBX0Rsc": "BannerSecInfo",
+  "QCLs6SV8": "RewardFlg",
+  "ET8L6iDw": "RewardGetId",
+  "EgW0rXQ9": "RewardGetMapId",
+  "45wVefcS": "RewardPoint",
+  "MrxFQ63W": "RewardBannerName",
+  "5mouF8P1": "RewardBannerInfo",
+  "M1p3ehVU": "RewardBannerSecInfo",
+  "A5efbo71": "BannerBg",
+  "vnhT2EM5": "EventBgm",
+  "td06MKEX": "NoticeId",
+  "fSxqkF10": "BannerId",
+  "tL6G9egd": "ItemId",
+  "C8Qf5bs6": "RaidState",
+  "VjJQ51uG": "StartTime",
+  "m8ivD4NX": "EndTime",
+  "NTXoA6e2": "DispStartTime",
+  "7Gvw6J82": "DispEndTime",
+  "V48um7Jw": "RewardEndTime",
+  "0iWgxc1X": "CondType",
+  "B2FW5Qjq": "CondParam"
+ },
+ "SpDungeonCondMst": {
+  "qnUhs32P": "EventType",
+  "uv60hgDW": "AreaId",
+  "U9iHsau3": "DungeonId",
+  "qo3PECw6": "MissionId",
+  "G4L0YIB2": "Name",
+  "w7VR6ypY": "Priority",
+  "Z0EN6jSh": "DispOrder",
+  "4yT7FUqj": "BannerInfo",
+  "7JBX0Rsc": "BannerSecInfo",
+  "xm7c08IS": "RewardType",
+  "QCLs6SV8": "RewardFlg",
+  "ET8L6iDw": "RewardGetId",
+  "EgW0rXQ9": "RewardGetMapId",
+  "45wVefcS": "RewardPoint",
+  "MrxFQ63W": "RewardBannerName",
+  "5mouF8P1": "RewardBannerInfo",
+  "M1p3ehVU": "RewardBannerSecInfo",
+  "A5efbo71": "BannerBg",
+  "vnhT2EM5": "EventBgm",
+  "td06MKEX": "NoticeId",
+  "fSxqkF10": "BannerId",
+  "tL6G9egd": "ItemId",
+  "C8Qf5bs6": "RaidState",
+  "z0ft1PK8": "LimitType",
+  "oY0vAuE9": "PossibleCnt",
+  "mTHe6pI0": "ActiveRule",
+  "VjJQ51uG": "StartTime",
+  "m8ivD4NX": "EndTime",
+  "NTXoA6e2": "DispStartTime",
+  "7Gvw6J82": "DispEndTime",
+  "V48um7Jw": "RewardEndTime",
+  "0iWgxc1X": "CondType",
+  "B2FW5Qjq": "CondParam"
+ },
+ "TownMst": {
+  "Gh92V3Tx": "TownId",
+  "G4L0YIB2": "?",
+  "9Pb24aSy": "WorldId",
+  "Esxe71j3": "LandId",
+  "uv60hgDW": "AreaId",
+  "0HUPxDf1": "IconId",
+  "juA0Z4m7": "SwitchInfo",
+  "U9hr20s7": "EffectSwitchInfo",
+  "q4f9IdMs": "FileInfo",
+  "DutE7B3F": "RouteId",
+  "DYTx1Is3": "BattleBgId",
+  "bs60p4LC": "FieldBgmResourceId",
+  "MxLFKZ13": "?"
+ },
+ "UserGloryMissionArchiveInfo": {
+  "pvS5A4kE": "?",
+  "qo3PECw6": "?",
+  "5mAIa0z1": "?",
+  "g4d2BXJp": "?",
+  "wF5Ac6ey": "?"
+ },
+ "GloryRankGroupMst": {
+  "xh7y0cmA": "RankGrouoId",
+  "E5R3sMfb": "RankId",
+  "5oPuXx1a": "RankRatio"
+ },
+ "GloryGimmickUnlockMst": {
+  "59kRbpKz": "UnlockType",
+  "rmhN3X5F": "?"
+ },
+ "GloryRankingInfo": {
+  "yN78E6XH": "?",
+  "V84xhbq3": "?",
+  "Pt3q6Se0": "?",
+  "B0CxyAK9": "?",
+  "qJre90x2": "?",
+  "eG6wicL9": "?",
+  "UbQ26oH4": "?",
+  "J0tnsW5m": "?",
+  "C15d9FDP": "?"
+ },
+ "GloryEventInfo": {
+  "L84eYzxv": "+0x24",
+  "uv60hgDW": "+0x28",
+  "nf4Js3K6": "+0x2c",
+  "VjJQ51uG": "+0x30",
+  "m8ivD4NX": "+0x48",
+  "BGFw7qi4": "+0x60",
+  "2oL4dNFy": "+0x78",
+  "uwHx3jk0": "+0x90",
+  "XY5ZfS0w": "+0xa8",
+  "0dh7yRIN": "+0xc0",
+  "4yT7FUqj": "+0xd8",
+  "td06MKEX": "+0xf0"
+ },
+ "GlorySeasonEventMst": {
+  "pvS5A4kE": "SeasonEventId",
+  "xh7y0cmA": "RankGroupId",
+  "Z20PuxDY": "GimmickGroupId",
+  "1b4t0SRA": "ExchangeShopGachaId"
+ },
+ "GloryGimmickMst": {
+  "M3JE6vnF": "GimmickId",
+  "G4L0YIB2": "?",
+  "4Ny9ztLJ": "TabType",
+  "H27Vr9UD": "Category",
+  "G97fnWwh": "OptionGroupId",
+  "3vE9pZCR": "GimmickType",
+  "xHZj7Va5": "Param"
+ },
+ "GloryMissionMst": {
+  "pvS5A4kE": "SeasonEventId",
+  "qo3PECw6": "MissionId",
+  "2fY1IomW": "BattleGroupId"
+ },
+ "GloryGimmickGroupMst": {
+  "Z20PuxDY": "GimmickGroupId",
+  "M3JE6vnF": "GimmickId",
+  "Z0EN6jSh": "DispOrder",
+  "59kRbpKz": "UnlockType",
+  "xHZj7Va5": "Param",
+  "J0tnsW5m": "Score"
+ },
+ "GloryMissionRestartInfo": {
+  "51xkq83U": "?",
+  "U92bySoZ": "?"
+ },
+ "UserGloryInfo": {
+  "pvS5A4kE": "?",
+  "UbQ26oH4": "?",
+  "5oPuXx1a": "?",
+  "E5R3sMfb": "?",
+  "D2gU5tET": "?",
+  "Vm07pZ2A": "?",
+  "C15d9FDP": "?",
+  "9B0KHFpJ": "?"
+ },
+ "UserGloryArchiveInfo": {
+  "9Tbns0eI": "?",
+  "NYb0Cri6": "?",
+  "6gAX1BpC": "?"
+ },
+ "GloryRankMst": {
+  "E5R3sMfb": "RankId",
+  "G4L0YIB2": "?"
+ },
+ "OAuthCount": {
+  "kZdGGshD": "?",
+  "5c0uG3AQ": "?"
+ },
+ "OAuthInfo": {
+  "kZdGGshD": "?"
+ },
+ "OAuthAccount": {
+  "7ZNo3Dyw": "?",
+  "f6ghlKoV": "?",
+  "pdVPd3oH": "?",
+  "rxFXLhvO": "?",
+  "oYDPRek5": "?",
+  "VBSNRs7c": "?",
+  "zIeUBlFj": "?",
+  "uTkBEEbC": "?",
+  "tC9LRaH8": "?",
+  "ekqUNmUM": "?",
+  "pmVVg3zq": "?",
+  "XQ2VXvrd": "?",
+  "A2kpbey6": "?",
+  "W9vvC9V4": "?",
+  "LnJkT8G6": "?",
+  "9Tbns0eI": "?",
+  "mESKDlqL": "?",
+  "iVN1HD3p": "?"
+ },
+ "sgPermitInfo": {
+  "KOTwIgCh": "?"
+ },
+ "SumallyRewardMst": {
+  "L84eYzxv": "+0x24",
+  "ip94Nqb7": "+0x28",
+  "XM4Ca3PF": "+0x2c",
+  "dX6cor8j": "+0x30",
+  "Wk1v6upb": "?",
+  "E93RGBky": "+0x78",
+  "vs48LZrt": "+0x90",
+  "q8z1w5No": "RewardFrameType"
+ },
+ "ChainGroupMst": {
+  "wNqUFdyn": "GroupId",
+  "2X8ncFu1": "HitNumber",
+  "qtkvrS60": "IconFile"
+ },
+ "ChainGroupDetailMst": {
+  "wNqUFdyn": "GroupId",
+  "ULAYukCb": "SkillId",
+  "5H4tCuqh": "UnitSeries"
+ },
+ "RaidRankingListInfo": {
+  "3HbFrqo5": "?",
+  "8s9wNSpd": "?",
+  "Lm2WY0NT": "?"
+ },
+ "RaidMenuInfo": {
+  "K3P1jcu7": "?",
+  "R01Wz7fe": "?",
+  "F4gkm9Rt": "?",
+  "Yc8Mm6y7": "?",
+  "Mmex5dU8": "?",
+  "xfirgH86": "?",
+  "7DTnc2Lt": "?"
+ },
+ "RaidTotalClearStateInfo": {
+  "L84eYzxv": "?",
+  "C8Qf5bs6": "?",
+  "6BUiq1o4": "?"
+ },
+ "RaidRankingStateInfo": {
+  "L84eYzxv": "?",
+  "C8Qf5bs6": "?",
+  "BGFw7qi4": "?",
+  "2oL4dNFy": "?",
+  "0dh7yRIN": "?",
+  "4yT7FUqj": "?",
+  "td06MKEX": "?"
+ },
+ "UserRaidInfo": {
+  "52ibRBqw": "?",
+  "UbQ26oH4": "?",
+  "pvS5A4kE": "?"
+ },
+ "ExviusPointRewardMst": {
+  "dSj2W4AL": "RewardId",
+  "7oCsK9BQ": "Point",
+  "dX6cor8j": "?"
+ },
+ "sgSplitLocalizedTextMst": {
+  "a4hXTIm0": "?",
+  "": "?",
+  "null": "?"
+ },
+ "OpeDmgRank": {
+  "42B7MGIU": "?",
+  "b6PwoB37": "?",
+  "4TrE3wc1": "?",
+  "f9NDT4B1": "?",
+  "IsWS4L1c": "?",
+  "aW10T2Uv": "?",
+  "qK8efn7k": "?",
+  "sm8Au2zW": "?"
+ },
+ "DmgRankMst": {
+  "42B7MGIU": "?",
+  "2fY1IomW": "?",
+  "DYTx1Is3": "?",
+  "1TGoyLN3": "?",
+  "0a87qEsc": "?"
+ },
+ "SpChallengeStatus": {
+  "fK3W9qYA": "ScheduleId",
+  "zF6QIY2r": "GroupId",
+  "es0Yun3Z": "RewardCount",
+  "uX54AqwV": "IsNew"
+ },
+ "SpChallengeScheduleMst": {
+  "fK3W9qYA": "ScheduleId",
+  "8s9wNSpd": "DispType",
+  "zF6QIY2r": "GroupId",
+  "G4L0YIB2": "?",
+  "sa1IipR6": "ResetType",
+  "BbnAH74Z": "Persistent",
+  "juA0Z4m7": "SwitchInfo",
+  "Z0EN6jSh": "DispOrder",
+  "VjJQ51uG": "StartDate",
+  "m8ivD4NX": "EndDate",
+  "9yEe4dt6": "RewardLimitDate"
+ },
+ "GambitMst": {
+  "d1499fb3": "GambitID",
+  "sx4kyW0i": "Type",
+  "xHZj7Va5": "Param",
+  "a4hXTIm0": "Target",
+  "Yc8Mm6y7": "Point",
+  "e7018d59": "ImgFileName",
+  "b9ee82af": "ScoreBonus",
+  "eda4d200": "DropBonus"
+ },
+ "GambitEventMst": {
+  "pvS5A4kE": "SeasonEventID",
+  "d4d924eb": "MinTierRequired",
+  "i1kVPwjL": "?"
+ },
+ "BundleItemMst": {
+  "4FF0gz8P": "?",
+  "EzXXHtTY": "?",
+  "jsvoa0I2": "?",
+  "6tSP4s8J": "?",
+  "52KBR9qV": "?",
+  "ZwpMzQWR": "?"
+ },
+ "BundleRankupMst": {
+  "EzXXHtTY": "?",
+  "4FF0gz8P": "?"
+ },
+ "BundleSubscrMst": {
+  "EzXXHtTY": "?",
+  "7oUX6QZK": "?"
+ },
+ "BundleMst": {
+  "EzXXHtTY": "?",
+  "3GtkuMJ1": "?",
+  "cSUSxGZA": "?",
+  "hJs2B3X5": "?",
+  "yZxOduZT": "?",
+  "QvqubbO7": "?",
+  "pRYHbNN5": "?",
+  "AOHRcCC2": "?",
+  "VjJQ51uG": "?",
+  "m8ivD4NX": "?",
+  "gzWIBU0I": "?",
+  "fW193id7": "?",
+  "TzvJwA60": "?",
+  "2bBLU6Tw": "?"
+ },
+ "SpDungeonEventInfo": {
+  "G4L0YIB2": "?",
+  "qnUhs32P": "?",
+  "VjJQ51uG": "?",
+  "m8ivD4NX": "?"
+ },
+ "DailyLoginBonusInfo": {
+  "LcWVnqNz": "?",
+  "ifYhsWM8": "?",
+  "tL6G9egd": "?",
+  "YWF08vZS": "?",
+  "5GNDIwPX": "?",
+  "6tSP4s8J": "?",
+  "74wLIT8O": "?"
+ },
+ "DailyLoginBonusBanner": {
+  "lO28ROQ0": "?"
+ },
+ "TickerLogInfo": {
+  "9XyCMoG0": "Category",
+  "m3Wghr1j": "FriendId",
+  "9qh17ZUf": "HandleName",
+  "xHZj7Va5": "Param"
+ },
+ "TickerLogCategoryMst": {},
+ "TickerDefineMessageMst": {
+  "m5XRK9LB": "?",
+  "Z0EN6jSh": "?",
+  "Wk1v6upb": "?"
+ },
+ "SpChallengeTickerInfo": {
+  "LVG65KBQ": "SpChallengeScheduleName",
+  "Zmka8t36": "SpChallengeName"
+ },
+ "sgPanelQuestStatus": {
+  "fK3W9qYA": "+0x24",
+  "es0Yun3Z": "+0x2c",
+  "uX54AqwV": "+0x30",
+  "1": "?"
+ },
+ "sgPanelQuestUserQuestExtraInfo": {
+  "fK3W9qYA": "ScheduleId",
+  "zF6QIY2r": "GroupId",
+  "xm7c08IS": "RewardType",
+  "QCLs6SV8": "RewardFlag",
+  "1": "?"
+ },
+ "sgPanelQuestUserQuestInfo": {
+  "fK3W9qYA": "ScheduleId",
+  "zF6QIY2r": "GroupId",
+  "V36ygRYs": "ChallengeId",
+  "oz5Vt6AR": "ProgressValue",
+  "Ag8bisM0": "ClearFlag",
+  "QCLs6SV8": "RewardFlag",
+  "1": "?"
+ },
+ "sgPanelQuestScheduleMst": {
+  "fK3W9qYA": "ScheduleId",
+  "zF6QIY2r": "?",
+  "BbnAH74Z": "IsPersistent",
+  "Z0EN6jSh": "DispOrder",
+  "VjJQ51uG": "StartDate",
+  "m8ivD4NX": "EndDate",
+  "4P7BaEed": "LimitDate",
+  "1": "?"
+ },
+ "sgPanelQuestMst": {
+  "V36ygRYs": "ChallengeId",
+  "zF6QIY2r": "GroupId",
+  "H27Vr9UD": "Category",
+  "Z0EN6jSh": "DispOrder",
+  "xYij5P9C": "ProgressType",
+  "oz5Vt6AR": "ProgressMax",
+  "Pzn5h0Ga": "ConditionInfo",
+  "0iWgxc1X": "ConditionType",
+  "B2FW5Qjq": "ConditionParam",
+  "dX6cor8j": "RewardInfo",
+  "YtNcg3E3": "LocationId"
+ },
+ "sgPanelQuestGroupMst": {
+  "fK3W9qYA": "ScheduleId",
+  "zF6QIY2r": "GroupId",
+  "5e2xo65x": "RewardInfoCompleted",
+  "9neAsUui": "?",
+  "VcnF0Qyt": "?",
+  "JRpHYrcf": "?",
+  "xQGaV4rq": "?",
+  "Z9DG2ftx": "?",
+  "nnh27KwE": "?",
+  "xJIcglf6": "?",
+  "ybd0k1yF": "?"
+ },
+ "TrophyMst": {
+  "t86L4JR3": "TrophyId",
+  "ds08vefa": "AwardId",
+  "XYG0uFv5": "Grade",
+  "NYb0Cri6": "ArchiveId",
+  "nw2FXyo8": "TargetVal",
+  "dX6cor8j": "RewardInfo",
+  "dIPkNn61": "OpenSwitch",
+  "5cfi4jqE": "EnableTrophyCount"
+ },
+ "TrophyRewardMst": {
+  "15Y6b8Kp": "TrophyRewardId",
+  "i2Pq9NtI": "TrophyCnt",
+  "dX6cor8j": "RewardInfo",
+  "dIPkNn61": "OpenSwitch"
+ },
+ "sgMissionSkillPointMst": {
+  "qo3PECw6": "?",
+  "3V7vwrcM": "?"
+ },
+ "sgUnitSeriesHiddenSkill": {
+  "woghJa61": "?",
+  "uNQgv5QM": "?",
+  "umTJJ97w": "?"
+ },
+ "sgHiddenSkillMst": {
+  "uNQgv5QM": "?",
+  "7UR4J2SE": "?",
+  "3V7vwrcM": "?",
+  "ULAYukCb": "?",
+  "kjK5eW55": "?",
+  "yjY4GK3X": "?"
+ },
+ "AnimationMst": {
+  "d4DU6RNJ": "AnimationID",
+  "JDFMe3A7": "AnimeName",
+  "g38Pjk10": "FileName",
+  "Dc5w1Yda": "EffectInfo"
+ },
+ "ReductionExtMst": {
+  "Y1CU8hNA": "ReductionId",
+  "26BRbgSG": "ReductionType",
+  "1hmboUt6": "TargetType",
+  "QJ1Bs73K": "TargetId",
+  "0HUPxDf1": "IconFileName",
+  "fSxqkF10": "GateIconFileName"
+ },
+ "EventSetMst": {
+  "evr3RH1b": "?",
+  "G4L0YIB2": "?",
+  "qnUhs32P": "EventType",
+  "xHZj7Va5": "Param",
+  "w7VR6ypY": "Priority",
+  "VjJQ51uG": "StartDate",
+  "m8ivD4NX": "EndDate",
+  "cY5V0MZi": "Weekday"
+ },
+ "SpDungeonExtMst": {
+  "3wdLXT5i": "SpEventId",
+  "LnT2dZ7Q": "SpDungeonExtId",
+  "8Q4LPfBw": "SpEventType",
+  "fMDx4Yc5": "TargetType",
+  "gSX38iPB": "TargetId",
+  "0HUPxDf1": "IconFileName",
+  "fSxqkF10": "GateIconFileName"
+ },
+ "UserPurchaseInfo": {
+  "K1G4fBjF": "?",
+  "sC2xQ30R": "?",
+  "e0R9g4F7": "?",
+  "3dQp1bBY": "?",
+  "ta3wZTN0": "?"
+ },
+ "UserPurchaseListInfo": {
+  "D7FX3MYh": "DiamondId",
+  "bj4na3FV": "DiamondExtId",
+  "pKEF6B5m": "DiamondEventId",
+  "Mpw1RHa7": "BonusP",
+  "sx4kyW0i": "Type",
+  "6A0UrG1R": "BalloonMsg",
+  "Y6Imoyq3": "BalloonDate",
+  "mAS53v92": "BonusMsg",
+  "PWN98f6B": "DiamondRewardId",
+  "25HVQ3rg": "RewardMsg",
+  "JtayH9d7": "RewardText",
+  "dX6cor8j": "RewardInfo",
+  "Z0EN6jSh": "Disporder",
+  "8s9wNSpd": "FrameType",
+  "i1H4Whof": "RewardTitle",
+  "E90oBqct": "RewardBalloonType",
+  "K3BV17gk": "InfoType",
+  "hnLD21Gs": "SaleState"
+ },
+ "PurchaseLimitMst": {
+  "bxzJ9yW4": "LowerAge",
+  "e6K5VBCI": "UpperAge",
+  "QLR69Kvd": "LimitAmount",
+  "Tx6MGkJ1": "?"
+ },
+ "PurchaseSettlement": {
+  "D7FX3MYh": "?",
+  "9gCG8jnK": "?",
+  "Gy9iws0u": "?",
+  "X9Y2fHVk": "?",
+  "y2Xrq6jM": "?",
+  "HVnLs7I0": "?",
+  "TzvJwA60": "?"
+ },
+ "PurchaseEventInfo": {
+  "pKEF6B5m": "DiaEventId",
+  "G4L0YIB2": "EventName",
+  "fSxqkF10": "BannerId",
+  "Z0EN6jSh": "DispOrder",
+  "VjJQ51uG": "StartDate",
+  "m8ivD4NX": "EndDate",
+  "0iWgxc1X": "CondType",
+  "ks2RL5tY": "?"
+ },
+ "sgReportBack": {
+  "86f76840": "?",
+  "da99ba05": "?"
+ },
+ "sgReportState": {
+  "950510b8": "?"
+ },
+ "ItemExplainMst": {
+  "tL6G9egd": "?",
+  "T7aEx3Mj": "?",
+  "VC9F3eJn": "?"
+ },
+ "MagicExplainMst": {
+  "QV1HE7Wq": "?",
+  "T7aEx3Mj": "?"
+ },
+ "EquipItemExplainMst": {
+  "J1YX9kmM": "?",
+  "T7aEx3Mj": "?",
+  "VC9F3eJn": "?"
+ },
+ "AbilityExplainMst": {
+  "Ga5V42LZ": "?",
+  "T7aEx3Mj": "?"
+ },
+ "ImportantItemExplainMst": {
+  "2dfixko3": "?",
+  "T7aEx3Mj": "?",
+  "VC9F3eJn": "?",
+  "ShTbN3q9": "?"
+ },
+ "OpeSlot": {
+  "2cEMSz9m": "?"
+ },
+ "UserPartyRegisterSlotInfo": {
+  "YLi31qam": "SlotNo",
+  "o0T4S52k": "SlotType",
+  "G4L0YIB2": "Name",
+  "52W9gGbR": "UnitInfo",
+  "w1JG7i9j": "BraveShiftInfo",
+  "XZ4Kh7Ic": "BeastInfo",
+  "93Y6evuT": "EquipInfo",
+  "80NUYFMJ": "MateriaInfo",
+  "r21y0YzS": "DeckNo",
+  "2c8nqLrM": "SkinInfo",
+  "nQ1iAGf3": "VisionCardInfo"
+ },
+ "BattleFieldEffectMst": {
+  "Kj4V1iGe": "?",
+  "2kq0BpnD": "?",
+  "Ha9G5sCS": "?",
+  "k6Y8ysMA": "?",
+  "T7aEx3Mj": "?",
+  "VC9F3eJn": "?",
+  "h5t4yBm2": "?",
+  "EZ6o7rsJ": "?",
+  "HrM87jye": "?"
+ },
+ "AbilityMst": {
+  "Ga5V42LZ": "?",
+  "G4L0YIB2": "?",
+  "52KBR9qV": "SkillRank",
+  "Z0EN6jSh": "DispOrder",
+  "8cY9hejo": "?",
+  "6p90IFnC": "?",
+  "a4hXTIm0": "Target",
+  "oPD4yL58": "TargetRange",
+  "H4zD2IQ5": "Wait",
+  "2kq0BpnD": "ProcessType",
+  "Ha9G5sCS": "ProcessParam",
+  "PI18xnkD": "ProcessFrame",
+  "5A8SmwyC": "EffectFrame",
+  "a9DvZ70c": "?",
+  "0HUPxDf1": "IconId",
+  "t5Q4wZ7v": "EquipCondition",
+  "J35nicFV": "ExecuteType",
+  "yjY4GK3X": "SkillType",
+  "aR5i4ewA": "SkillKind",
+  "Isb1GDe2": "AttackType",
+  "Af2Pc0Jz": "MoveType",
+  "KosY4a18": "CommandType",
+  "Jn6BbR2P": "ElemAtkCsv",
+  "5w1o9DPV": "MotioinType",
+  "7irj9hAb": "?",
+  "z1q8AIXD": "?",
+  "2QoE3PtB": "MultiUseFlg",
+  "fwChg17k": "SublimationRank",
+  "iUIxB65H": "FirstSkillId",
+  "58bfqWsR": "AvoidDisable",
+  "Q9uV5zqc": "ConsuingElem",
+  "6ZEyK95f": "DescriptionFormatId",
+  "n1eAG69i": "RbCategory",
+  "juA0Z4m7": "+0x1d0",
+  "5c3dU9nP": "IsBraveAbility",
+  "U45hAmrX": "FirstBattleFlg",
+  "LNjKzg51": "AllImpactFlg"
+ },
+ "LearningMst": {
+  "un32MdKk": "?",
+  "staFu8U1": "?",
+  "QLfe23bu": "?",
+  "ixDq7yJ8": "?"
+ },
+ "TribeMst": {},
+ "MonsterPartsExtStatusMst": {
+  "e56NZY42": "MonsterBreakID",
+  "CX5D2V1j": "MonsterBreakHp",
+  "JX6mCav4": "MonsterBreakTurnCnt",
+  "zW97Bico": "MonsterBreakHpAddType",
+  "8HnQR9Wx": "MonsterBreakHpAddValue",
+  "RHe5r72C": "MonsterWeaponResist",
+  "EwZ40mt3": "MonsterWeaponResistLibra"
+ },
+ "BattleBgMst": {
+  "DYTx1Is3": "BgID",
+  "9ZCEWn0z": "ResourceId",
+  "IS4s7uYk": "BgImage",
+  "Dc5w1Yda": "EffectInfo"
+ },
+ "ScenarioBattleMst": {
+  "ja07xgLF": "ScenarioBattleID",
+  "6w4xiIsS": "BattleBgmResourceID"
+ },
+ "ScenarioBattleGroupMst": {
+  "ja07xgLF": "ScenarioBattleID",
+  "2fY1IomW": "BattleGroupID",
+  "T03qgLWA": "ContinuePermit",
+  "14FMQseU": "EscapeFlg",
+  "V2mCH5UR": "ScriptInfo",
+  "4K8t5dVh": "SurpriseAtkFlg"
+ },
+ "sgLimitedSkillMst": {
+  "ULAYukCb": "?",
+  "yjY4GK3X": "?",
+  "YNdz6NJS": "?",
+  "gpaLEe97": "?",
+  "zLwtW7GE": "?",
+  "hcTHRBSJ": "?"
+ },
+ "MagicMst": {
+  "QV1HE7Wq": "?",
+  "G4L0YIB2": "?",
+  "Z0EN6jSh": "DispOrder",
+  "8cY9hejo": "?",
+  "6X0fxsdw": "MagicType",
+  "52KBR9qV": "SkillRank",
+  "a4hXTIm0": "Target",
+  "oPD4yL58": "TargetRange",
+  "H4zD2IQ5": "Wait",
+  "2kq0BpnD": "ProcessType",
+  "Ha9G5sCS": "ProcessParam",
+  "PI18xnkD": "ProcessFrame",
+  "5A8SmwyC": "EffectFrame",
+  "a9DvZ70c": "?",
+  "0HUPxDf1": "IconId",
+  "t5Q4wZ7v": "EquipCondition",
+  "J35nicFV": "ExecuteType",
+  "yjY4GK3X": "SkillType",
+  "aR5i4ewA": "SkillKind",
+  "AegvG91P": "UseCase",
+  "Isb1GDe2": "AttackType",
+  "Af2Pc0Jz": "MoveType",
+  "KosY4a18": "CommandType",
+  "Jn6BbR2P": "ElemAtkCsv",
+  "5w1o9DPV": "MotioinType",
+  "7irj9hAb": "?",
+  "fwChg17k": "SublimationRank",
+  "iUIxB65H": "FirstSkillId",
+  "58bfqWsR": "AvoidDisable",
+  "Q9uV5zqc": "ConsuingElem",
+  "6ZEyK95f": "DescriptionFormatId",
+  "n1eAG69i": "RbCategory",
+  "juA0Z4m7": "+0x1e0",
+  "5c3dU9nP": "IsBraveAbility"
+ },
+ "LimitBurstMst": {
+  "PR2HIc71": "?",
+  "G4L0YIB2": "?",
+  "g5NCK7Gi": "LimitBurstType",
+  "a4hXTIm0": "Target",
+  "oPD4yL58": "TargetRange",
+  "Af2Pc0Jz": "MoveType",
+  "2kq0BpnD": "ProcessType",
+  "Ha9G5sCS": "ProcessParam",
+  "PI18xnkD": "ProcessFrame",
+  "5A8SmwyC": "EffectFrame",
+  "a9DvZ70c": "?",
+  "0HUPxDf1": "IconId",
+  "t5Q4wZ7v": "EquipCondition",
+  "J35nicFV": "ExecuteType",
+  "yjY4GK3X": "SkillType",
+  "aR5i4ewA": "SkillKind",
+  "Isb1GDe2": "AttackType",
+  "KosY4a18": "CommandType",
+  "Jn6BbR2P": "ElemAtkCsv",
+  "5w1o9DPV": "MotioinType",
+  "6uvHX2JG": "?",
+  "7irj9hAb": "?",
+  "58bfqWsR": "AvoidDisable",
+  "q4f9IdMs": "FileInfo",
+  "6ZEyK95f": "DescriptionFormatId"
+ },
+ "OverDriveMst": {
+  "woghJa61": "UnitSeries",
+  "f8vk4JrD": "NvExLv",
+  "Ga5V42LZ": "AbilityId",
+  "SVT5aU9n": "SubCategoryId",
+  "7LIoPpG9": "Cost",
+  "d50jHgNT": "CoolDown",
+  "1ovyP04j": "ExeLimit",
+  "q4f9IdMs": "FileInfo"
+ },
+ "MonsterPassiveSkillMst": {
+  "6oWt9bL3": "Name",
+  "G4L0YIB2": "Name",
+  "a4hXTIm0": "Target",
+  "oPD4yL58": "TargetRange",
+  "2kq0BpnD": "ProcessType",
+  "Ha9G5sCS": "ProcessParam",
+  "PI18xnkD": "ProcessFrame",
+  "5A8SmwyC": "EffectFrame",
+  "a9DvZ70c": "?",
+  "J35nicFV": "ExecuteType",
+  "yjY4GK3X": "SkillType",
+  "aR5i4ewA": "SkillKind",
+  "Isb1GDe2": "AttackType",
+  "KosY4a18": "CommandType"
+ },
+ "MonsterSkillMst": {
+  "6E5u1xrs": "?",
+  "G4L0YIB2": "?",
+  "8cY9hejo": "Target",
+  "a4hXTIm0": "Target",
+  "oPD4yL58": "TargetRange",
+  "H4zD2IQ5": "Wait",
+  "2kq0BpnD": "ProcessType",
+  "Ha9G5sCS": "ProcessParam",
+  "PI18xnkD": "ProcessFrame",
+  "5A8SmwyC": "EffectFrame",
+  "a9DvZ70c": "?",
+  "J35nicFV": "ExecuteType",
+  "yjY4GK3X": "SkillType",
+  "aR5i4ewA": "SkillKind",
+  "Isb1GDe2": "AttackType",
+  "KosY4a18": "CommandType",
+  "Jn6BbR2P": "ElemAtkCsv",
+  "un32MdKk": "LearningId",
+  "7irj9hAb": "?",
+  "58bfqWsR": "AvoidDisable",
+  "5w1o9DPV": "MotioinType",
+  "rtw4F6hn": "MoveType",
+  "PR2HIc71": "LimitBurstId",
+  "LBye01Wi": "?"
+ },
+ "MonsterPassiveSkillSetMst": {
+  "jmKe42Yg": "SkillSetId",
+  "4kVnNws6": "SkillInfo"
+ },
+ "FieldTreasureMst": {
+  "4tNM5fGC": "FieldTreasureID",
+  "1IdhQ3Rw": "TreasureType",
+  "NiG2wL3A": "TreasureInfo",
+  "juA0Z4m7": "SwitchInfo",
+  "dIPkNn61": "OpenSwitch"
+ },
+ "MonsterPartsBreakMst": {
+  "e56NZY42": "MonsterBreakID",
+  "G4L0YIB2": "?",
+  "9NBV1XCS": "Atk",
+  "Pn5w9dfh": "Def",
+  "84FJM3PD": "Intl",
+  "hn42BL3Q": "?",
+  "D9Nb7jgd": "?",
+  "T8xMDAZ4": "Mnd",
+  "5A8SmwyC": "?",
+  "a9DvZ70c": "?",
+  "a9qg8vnP": "Tribe",
+  "3HriTp6B": "UnitID",
+  "rB70Ls63": "?",
+  "rtw4F6hn": "?",
+  "f67khsQZ": "PhysicsDmgCut",
+  "Q1qLbx93": "MagicDmgCut",
+  "zPu2iUK8": "SpResist",
+  "Rcqa1Zt7": "DebuffResists",
+  "n0UEb71s": "BadStateResistAdd",
+  "h8V3AzqP": "?",
+  "9rXm2fJP": "LibraOffset",
+  "2RZQ0yfb": "AtkPos",
+  "kSL0M69n": "FlipFlg",
+  "cNzS27x6": "MpDecFlg",
+  "6uvHX2JG": "BreakDescription",
+  "tPh7ue1c": "?",
+  "G5HbL0vM": "AdjustLogType",
+  "LBye01Wi": "?"
+ },
+ "MonsterMst": {
+  "xqartN26": "MonsterID",
+  "G4L0YIB2": "?",
+  "V9j8wJcC": "DictionaryID"
+ },
+ "MonsterPartsMst": {
+  "xqartN26": "MonsterID",
+  "6Yc4RkdM": "PartsNum",
+  "G4L0YIB2": "?",
+  "fh31sk7B": "Hp",
+  "PC97pWQj": "Mp",
+  "9NBV1XCS": "Atk",
+  "Pn5w9dfh": "Def",
+  "84FJM3PD": "Intl",
+  "T8xMDAZ4": "Mnd",
+  "hn42BL3Q": "?",
+  "D9Nb7jgd": "?",
+  "2U3Zbxpy": "MaxActCnt",
+  "0ePkR9nZ": "MinActCnt",
+  "4Y2DGP7m": "?",
+  "LBye01Wi": "?",
+  "e56NZY42": "MonsterBreakID",
+  "B6H34Mea": "?",
+  "7UR4J2SE": "Gil",
+  "5A8SmwyC": "?",
+  "a9DvZ70c": "?",
+  "8a6gAwN9": "?",
+  "A5x02C6a": "SkillSetId",
+  "jmKe42Yg": "PassiveSkillSetId",
+  "n0UEb71s": "BadStateResistAdd",
+  "7wV3QZ80": "Level",
+  "f67khsQZ": "PhysicsDmgCut",
+  "Q1qLbx93": "MagicDmgCut",
+  "zPu2iUK8": "SpResist",
+  "Y9Vz8WNH": "SpResistReverse",
+  "3frn4ILX": "StealInfo",
+  "IRf10dwx": "StealRareInfo",
+  "e5xoiC84": "StealUniqueInfo",
+  "ATM35pjf": "StealGilInfo",
+  "a9qg8vnP": "Tribe",
+  "0dQ4JPAp": "CoreFlg",
+  "7KYufEd5": "TouchRect",
+  "w04FtZqB": "OverHeadPos",
+  "h8V3AzqP": "?",
+  "9rXm2fJP": "LibraOffset",
+  "Wm93vGVU": "StealCntLimit",
+  "Rcqa1Zt7": "DebuffResists",
+  "3HriTp6B": "UnitID",
+  "rB70Ls63": "?",
+  "rtw4F6hn": "?",
+  "c76s0ehT": "AttackFlushFlg",
+  "kSL0M69n": "FlipFlg",
+  "cNzS27x6": "MpDecFlg",
+  "tPh7ue1c": "?",
+  "wDW93BxJ": "?",
+  "G5HbL0vM": "AdjustLogType",
+  "2RZQ0yfb": "AtkPos",
+  "m28pD1GM": "MultiDeadFlg"
+ },
+ "BattleGroupMst": {
+  "2fY1IomW": "BattleGroupID",
+  "xqartN26": "MonsterID",
+  "Z0EN6jSh": "DispOrder",
+  "MxLFKZ13": "DispPos",
+  "3t7pZM5V": "DeadEffect",
+  "WJdBp9f0": "InitialDisp",
+  "m9BvFk2X": "CallMax"
+ },
+ "FacebookRewardClaim": {},
+ "FacebookRewardList": {
+  "6KKvaT6A": "?",
+  "P9GhwNHX": "?",
+  "6uvHX2JG": "?",
+  "4YSjGZe8": "?",
+  "w7VR6ypY": "?",
+  "csUKh3GQ": "?"
+ },
+ "sgHomeMarqueeInfo": {
+  "nZfbucEw": "+0x70",
+  "TsZhcqbT": "?",
+  "JZryxaYY": "?",
+  "twb8TQPx": "?",
+  "ZkGp8XbQ": "?",
+  "zRZY8dcE": "+0x74",
+  "uP4695k3": "?",
+  "3c8348af": "+0x90"
+ },
+ "MonsterDictionaryMst": {
+  "V9j8wJcC": "DictionaryId",
+  "G4L0YIB2": "?",
+  "Z0EN6jSh": "DispOrder",
+  "pJ56sAEo": "FileName",
+  "QLfe23bu": "Index",
+  "ofrv24R6": "AlwaysOpen",
+  "A86KwrGh": "?",
+  "6w4xiIsS": "BattleBgmResourceId",
+  "DYTx1Is3": "BattleBgId",
+  "a9qg8vnP": "Tribe",
+  "kSL0M69n": "ReverseFlg",
+  "8s9wNSpd": "DispType"
+ },
+ "CharacterMst": {
+  "GBjEs49R": "CharacterID",
+  "G4L0YIB2": "?",
+  "H3GZkX8d": "ImgWidth",
+  "Uc1I3hmo": "ImgHeight",
+  "mJjnb8Q3": "FootPrintID",
+  "w8Ujb6Vf": "?"
+ },
+ "UserAdsGachaInfo": {
+  "Wk1Ef3rn": "?",
+  "0": "?",
+  "1": "?",
+  "M9aOIF9J": "?",
+  "YegmFQYI": "?"
+ },
+ "UserGachaLimitedInfo": {
+  "Cr0Qj9Ww": "TargetGachaId",
+  "xWk4X6gp": "LimitedStartDate",
+  "0Xv1J4rn": "LimitedEndDate"
+ },
+ "sgGachaSelectPrismMst": {
+  "tL6G9egd": "ItemID",
+  "e4mG8jTc": "TicketCount",
+  "Tx6MGkJ1": "StartDate",
+  "2CL6pZmE": "EndDate",
+  "3HriTp6B": "+0x4c"
+ },
+ "UserGachaSelectInfo": {
+  "3X1gLufw": "GachaSelectDetailId",
+  "Q8GLK1pz": "AllExchangeCount"
+ },
+ "sgGachaSelectPrismExe": {
+  "UJz5QED2": "?"
+ },
+ "GachaBoxDetailMst": {
+  "h6Tg0oGd": "GachaBoxId",
+  "Eebs2mB1": "GachaBoxDetailId",
+  "7iJpH5zZ": "TargetInfo",
+  "G4L0YIB2": "DispName",
+  "es0Yun3Z": "DistrCount",
+  "Z0EN6jSh": "DispOrder",
+  "0A34Ucnk": "PickupCnt"
+ },
+ "GachaPanelGroupMst": {
+  "vFqVXP19": "GachaPanelGroupId",
+  "q4m8aKr0": "GachaPanelDetailId",
+  "7iJpH5zZ": "TargetInfo",
+  "G4L0YIB2": "Name",
+  "Z0EN6jSh": "DispOrder",
+  "QCLs6SV8": "RewardFlg"
+ },
+ "UserGachaSelectProductInfo": {
+  "jPV7Xc4N": "GachaSelectProductId",
+  "3X1gLufw": "GachaSelectDetailId",
+  "Q8GLK1pz": "ExchangeCount"
+ },
+ "UserGachaDiscountInfo": {
+  "nqzG3b2v": "?",
+  "X1IuZnj2": "?",
+  "08MuyfqD": "?",
+  "km0aS4b1": "?",
+  "Apfj8IT2": "?"
+ },
+ "UserGachaBoxInfo": {
+  "h6Tg0oGd": "GachaBoxId",
+  "Eebs2mB1": "GachaBoxDetailId",
+  "08MuyfqD": "TermExeCnt",
+  "5vFjunq1": "GachaDetailInfo"
+ },
+ "UserGachaInfo": {
+  "X1IuZnj2": "GachaId",
+  "nqzG3b2v": "GachaDetailId",
+  "Lqenh7d2": "TermStartData",
+  "u7dM3XwK": "TermEndData",
+  "08MuyfqD": "TermExeCnt",
+  "L4QmV0Nz": "TotalExeCnt"
+ },
+ "GachaScheduleMst": {
+  "X1IuZnj2": "GachaId",
+  "Z0EN6jSh": "Disporder",
+  "w2A76noc": "BannerType",
+  "4yT7FUqj": "?",
+  "5vFjunq1": "NowBoxGachaDetailId",
+  "iD5g8f7Q": "BoxGachaDetailIds",
+  "tMykU8v5": "DiscountDispInfo",
+  "0o1vfBQs": "DiscountCnt",
+  "goAiX84L": "NoticeInfo",
+  "VjJQ51uG": "StartDate",
+  "m8ivD4NX": "EndDate",
+  "N2PkD9sy": "UpdateDate"
+ },
+ "sgAdsGachaEffectMst": {
+  "Gt9XFcZ2": "?",
+  "nqzG3b2v": "?",
+  "7iJpH5zZ": "?",
+  "CvI8JDYQ": "?"
+ },
+ "UserGachaPanelInfo": {
+  "X1IuZnj2": "GachaId",
+  "LFoU0M3v": "GachaPanelId",
+  "g0NnzJF1": "GachaPanelGroupId",
+  "vFqVXP19": "GachaPanelGroupId",
+  "q4m8aKr0": "GachaPanelDetailId",
+  "08MuyfqD": "TermExeCnt"
+ },
+ "GachaSelectUnitMst": {
+  "3HriTp6B": "+0x4c",
+  "e4mG8jTc": "TicketCount",
+  "VjJQ51uG": "StartDate",
+  "m8ivD4NX": "EndDate"
+ },
+ "sgGachaDetailExtraMst": {
+  "X1IuZnj2": "GachaId",
+  "nqzG3b2v": "GachaDetailId",
+  "ugydc5sa": "?",
+  "nQEbI6iO": "?"
+ },
+ "GachaDetailMst": {
+  "X1IuZnj2": "GachaId",
+  "nqzG3b2v": "GachaDetailId",
+  "G4L0YIB2": "GachaName",
+  "ijEey5f7": "ExeType",
+  "0GgK6ytT": "?",
+  "RZ6z12Dt": "TicketGroupId",
+  "1ovyP04j": "ExeLimit",
+  "XFLm4Mx6": "ImgBtn",
+  "4yT7FUqj": "BannerInfo",
+  "t6aQ1voV": "BannerDetailInfo",
+  "iopjzR36": "BgInfo",
+  "tp6Hy0m1": "UnusableInfo",
+  "3kQKydT5": "BoxCntLower",
+  "u2psrI84": "KeyItem",
+  "W2ikFG9f": "KeyDialogMsg",
+  "nue9a3yb": "KeyImageInfo",
+  "9ZCEWn0z": "BgmMapResId",
+  "wM9AfX6I": "BgmMapResVersion",
+  "iKJp3am4": "GachaBoxId",
+  "LFoU0M3v": "GachaPanelId",
+  "BUW0I4JL": "UnitMotionInfo",
+  "Rw4fS2m1": "UnitLBCVNameInfo",
+  "3Rd6qA8V": "GachaBattleBgId",
+  "Knra4I19": "DiscountFlg"
+ },
+ "GachaSelectProductMst": {
+  "jPV7Xc4N": "GachaSelectProductId",
+  "3X1gLufw": "GachaSelectDetailId",
+  "P4puB2ch": "ProductInfo",
+  "e4mG8jTc": "Price",
+  "uYcL8IQ1": "ExchangeLimitCount",
+  "Z0EN6jSh": "DispOrder",
+  "6uvHX2JG": "?",
+  "VjJQ51uG": "StartDate",
+  "m8ivD4NX": "EndDate",
+  "fbcj5Aq9": "?",
+  "JasF1S3u": "?"
+ },
+ "sgUserGachaRerollStatus": {
+  "6tSP4s8J": "?"
+ },
+ "sgGachaRerollMst": {
+  "X1IuZnj2": "GachaId",
+  "3y0PMbuK": "RerollLimit",
+  "qJXznUzx": "RerollCostInfo"
+ },
+ "GachaPanelResult": {
+  "vFqVXP19": "?",
+  "q4m8aKr0": "?"
+ },
+ "sgGachaRerollExe": {
+  "X1IuZnj2": "?",
+  "nqzG3b2v": "?",
+  "UJz5QED2": "?",
+  "zoU5J3Kq": "?",
+  "FtoS8aq2": "?",
+  "uR70J6Lr": "?"
+ },
+ "GachaExe": {
+  "X1IuZnj2": "?",
+  "nqzG3b2v": "?",
+  "2RtVPS3b": "?",
+  "zJ1A6HXm": "?",
+  "3HriTp6B": "?",
+  "UJz5QED2": "?",
+  "zoU5J3Kq": "?",
+  "uR70J6Lr": "?",
+  "yV45kbjw": "?",
+  "eb2ANT1m": "?",
+  "8schfem9": "?",
+  "oY0vAuE9": "?"
+ },
+ "UserGachaStepInfo": {
+  "X1IuZnj2": "GachaId",
+  "upv38FtD": "StepNum"
+ },
+ "UserGachaPanelState": {
+  "X1IuZnj2": "?",
+  "nqzG3b2v": "?",
+  "LFoU0M3v": "?",
+  "vFqVXP19": "?"
+ },
+ "GachaSelectDetailMst": {
+  "3X1gLufw": "GachaSelectDetailId",
+  "X1IuZnj2": "GachaId",
+  "JV8AIH3n": "ShopType",
+  "Z0EN6jSh": "DispOrder",
+  "fSxqkF10": "BannerId",
+  "uYcL8IQ1": "LimitCount",
+  "6uvHX2JG": "ShopText",
+  "VjJQ51uG": "StartDate",
+  "m8ivD4NX": "EndDate",
+  "0GgK6ytT": "NeedItemInfo"
+ },
+ "GachaMst": {
+  "X1IuZnj2": "GachaId",
+  "G4L0YIB2": "?",
+  "XFLm4Mx6": "ImgBtn",
+  "T7aEx3Mj": "?",
+  "VC9F3eJn": "?",
+  "g38Pjk10": "AnimeFileName",
+  "JDFMe3A7": "AnimeName",
+  "x14FKIgn": "UpsetRate",
+  "5hjAJzC0": "AppearanceType",
+  "sx4kyW0i": "Type",
+  "8s9wNSpd": "DisplayType",
+  "GBZbgp18": "HandoverFlg",
+  "9ZCEWn0z": "BgmMapResId",
+  "wM9AfX6I": "BgmMapResVersion",
+  "7xBNR2MH": "GachaLayout",
+  "rfoIKV18": "LinkingGachaId",
+  "oK38YieF": "?",
+  "V9j8wJcC": "MonsterDicId",
+  "2RtVPS3b": "RepeatCnt",
+  "null": "?"
+ },
+ "GachaPanelMst": {
+  "LFoU0M3v": "GachaPanelId",
+  "X1IuZnj2": "GachaId",
+  "g0NnzJF1": "GachaPanelGroupInfo",
+  "vFqVXP19": "GachaPanelGroupId",
+  "d4DU6RNJ": "AnimeId",
+  "JieLXR57": "PanelAnimeId",
+  "Wk1v6upb": "Message"
+ },
+ "UnitSeriesLvAcquireMst": {
+  "woghJa61": "?",
+  "2EusAP6T": "?",
+  "7wV3QZ80": "?",
+  "i6kc1jN0": "?",
+  "1Zsh27mS": "?",
+  "5Mgpv8hJ": "?",
+  "f8vk4JrD": "?",
+  "59kRbpKz": "?"
+ },
+ "JobMst": {},
+ "UnitMix": {
+  "og2GHy49": "?",
+  "WbGYcN17": "?",
+  "7UR4J2SE": "?",
+  "B6H34Mea": "?",
+  "UDMIFB72": "?",
+  "1dT7ha9H": "?",
+  "eAM5B1qt": "?",
+  "Qic38SuC": "?",
+  "9mu4boy7": "?",
+  "E90oBqct": "?"
+ },
+ "NvShiftMst": {
+  "rZhG3M4b": "NvShiftId",
+  "4fbM3gWc": "ReturnType",
+  "f7yISEz8": "TurnInfo",
+  "5A8SmwyC": "EffectInfo"
+ },
+ "UnitExClassUp": {
+  "og2GHy49": "?",
+  "KCk8u0am": "?",
+  "Knra4I19": "?",
+  "Qic38SuC": "?"
+ },
+ "UnitSeriesNvPieceMst": {
+  "woghJa61": "?",
+  "tL6G9egd": "?"
+ },
+ "OpeUnitExchangeMail": {
+  "i0YJe9WG": "?"
+ },
+ "UnitExpPatternMst": {
+  "0W7g6YXS": "PatternID",
+  "7wV3QZ80": "Lv",
+  "93fnYUJG": "NeedExp"
+ },
+ "NvExClassUpMst": {
+  "JPW8Vs40": "NvSeriesId",
+  "f8vk4JrD": "NvExLv",
+  "7UR4J2SE": "Gil",
+  "3X2V5mxS": "SublimationInfo",
+  "KCk8u0am": "MaterialInfo",
+  "q4mpoKz2": "?",
+  "dX6cor8j": "RewardInfo"
+ },
+ "UnitSeriesPowerUpPointMst": {
+  "RvN2W9Qx": "UnitSeriesPowerUpPointId",
+  "G4L0YIB2": "?",
+  "woghJa61": "UnitSeriesId",
+  "K5LEG0Da": "PointType",
+  "Yc8Mm6y7": "PointValue",
+  "0HUPxDf1": "IconId"
+ },
+ "UnitRoleMst": {
+  "eQn7H9wJ": "?",
+  "G4L0YIB2": "?",
+  "fRoJpV53": "?"
+ },
+ "UnitSell": {},
+ "UnitCharacterMst": {
+  "p7esQ2y3": "?",
+  "G4L0YIB2": "?"
+ },
+ "UnitEquip": {
+  "og2GHy49": "?",
+  "93Y6evuT": "?",
+  "80NUYFMJ": "?",
+  "nQ1iAGf3": "?",
+  "2c8nqLrM": "?",
+  "r21y0YzS": "?"
+ },
+ "UnitSeriesAppendSkillInfo": {
+  "woghJa61": "?",
+  "i6kc1jN0": "?",
+  "1Zsh27mS": "?"
+ },
+ "UnitClassUp": {
+  "og2GHy49": "?",
+  "WbGYcN17": "?",
+  "5u7VYNEX": "?",
+  "KCk8u0am": "?",
+  "02CI3bpE": "?",
+  "p9Xj4Anc": "?"
+ },
+ "UnitMst": {
+  "3HriTp6B": "UnitID",
+  "G4L0YIB2": "?",
+  "9fW0TePj": "Rare",
+  "UbSL8C7i": "Sex",
+  "a9qg8vnP": "Tribe",
+  "woghJa61": "UnitSeries",
+  "Z0EN6jSh": "DispOrder",
+  "aU3o2D4t": "MaxLv",
+  "0W7g6YXS": "ExpPatternID",
+  "uk6Wh8mw": "GrowthType",
+  "yY7U9TsP": "EquipCategories",
+  "wSB84Usi": "JoinParty",
+  "19ykfMgL": "MateriaCnt",
+  "em5hx4FX": "?",
+  "L0MX7edB": "?",
+  "o7Ynu1XP": "?",
+  "6tyb58Kc": "?",
+  "Y9H6TWnv": "?",
+  "sa8Ewx3H": "?",
+  "hn42BL3Q": "?",
+  "D9Nb7jgd": "?",
+  "5VtY0SIU": "?",
+  "PR2HIc71": "LimitBurstID",
+  "ENwn42DV": "MaxLimitBurstLv",
+  "a9DvZ70c": "?",
+  "5A8SmwyC": "EffectFrame",
+  "DjNRx0d6": "DropCheckCnt",
+  "IWv3u1xX": "JobId",
+  "u18nfD7p": "AmountSell",
+  "0W93YZvw": "AdjustParamMax",
+  "Y2X8d5R7": "?",
+  "N85uJT1d": "AdjustMixExp",
+  "1Rf2VDoI": "AdjustMixLbExp",
+  "Q1RJvK7r": "UnitTranslate",
+  "9mu4boy7": "?",
+  "zPu2iUK8": "SpResist",
+  "Y9Vz8WNH": "SpResistReverse",
+  "rB70Ls63": "MoveSpeed",
+  "rtw4F6hn": "AttackMoveType",
+  "1AXeT8Hg": "EscapeMoveType",
+  "QLfe23bu": "Index",
+  "f67khsQZ": "PhysicsDmgCut",
+  "Q1qLbx93": "MagicDmgCut",
+  "7KYufEd5": "TouchRect",
+  "w04FtZqB": "OverHeadPos",
+  "LBye01Wi": "?",
+  "b42ICFMc": "?",
+  "taQ69cIx": "GameTitleId",
+  "A86KwrGh": "?",
+  "2odVXyT8": "UseType",
+  "rUnq35N9": "AffinityType",
+  "C74EmZ1I": "?",
+  "hr2noe4M": "?",
+  "27GkYdEu": "?",
+  "JPW8Vs40": "NvSeriesId",
+  "5giCMUd2": "VisionCardID",
+  "I3SKJ4q0": "NvShiftOrder",
+  "rZhG3M4b": "NvShiftTurnInfoID",
+  "k9GFaWm1": "?",
+  "p7esQ2y3": "UnitCharacterID",
+  "GPUkhv72": "?",
+  "5Mgpv8hJ": "NvType",
+  "Ew8e6BAc": "UniqueMasterCrownItemId",
+  "Uv6Rj1b0": "LeaderSkillId"
+ },
+ "GameTitleMst": {
+  "taQ69cIx": "?",
+  "G4L0YIB2": "?",
+  "z2q6CaZt": "?",
+  "0HUPxDf1": "?"
+ },
+ "OpeUnitFavorite": {
+  "9Eb7m1NR": "?",
+  "mGuM1Z9e": "?"
+ },
+ "UnitGrowMst": {
+  "aU3o2D4t": "?",
+  "uk6Wh8mw": "?",
+  "7wV3QZ80": "?",
+  "UjKF93ok": "?"
+ },
+ "UnitClassUpMst": {
+  "3HriTp6B": "UnitID",
+  "t74crqAL": "ClassUpUnitID",
+  "7UR4J2SE": "Gil",
+  "KCk8u0am": "ElemInfo",
+  "9kzo8vjW": "PossibleDate",
+  "null": "PossibleDate"
+ },
+ "NpcMst": {
+  "Qvb5N1WT": "NpcID",
+  "G4L0YIB2": "?",
+  "pJ56sAEo": "FileName",
+  "mJjnb8Q3": "FootPrintID",
+  "w8Ujb6Vf": "?",
+  "7DTnc2Lt": "ImageInfo"
+ },
+ "ReinforcementVisionCardInfo": {},
+ "Reinforcement": {},
+ "ArchiveMst": {
+  "NYb0Cri6": "ArchiveId",
+  "G4L0YIB2": "?",
+  "Z0EN6jSh": "Disporder",
+  "rFd5CiV2": "VisibleType",
+  "0Lhus2Ak": "ArchiveType",
+  "rzg51uYX": "ResultType"
+ },
+ "ProcessPassiveTypeMst": {
+  "NEG80AtH": "?",
+  "VC9F3eJn": "?"
+ },
+ "ProcessTypeMst": {
+  "apws18uk": "?",
+  "TnBGbz45": "?",
+  "VC9F3eJn": "?",
+  "9MTHQq2J": "?"
+ },
+ "AbilitySwitchInfoExtMst": {
+  "8vAYn3IX": "SwitchId",
+  "1vb9QAkW": "AbilitySwitchType",
+  "xHZj7Va5": "Param",
+  "6uvHX2JG": "Description"
+ },
+ "AreaProcessPassiveTypeMst": {
+  "o5x3q1pV": "?",
+  "VC9F3eJn": "?"
+ },
+ "LeaderSkillMst": {
+  "Uv6Rj1b0": "LeaderSkillId",
+  "SVT5aU9n": "SubCategoryId",
+  "Ga5V42LZ": "AbilityId"
+ },
+ "StaticPartyDeckMst": {
+  "t8ev9cZ1": "StaticDeckId",
+  "G4L0YIB2": "Name",
+  "8jL1GQA9": "StaticUnitInfo"
+ },
+ "StaticUnitEquipMst": {
+  "1qchE0sf": "StaticUnitId",
+  "93Y6evuT": "EquipInfo",
+  "80NUYFMJ": "MateriaInfo",
+  "nQ1iAGf3": "VisionCardInfo"
+ },
+ "StaticUnitMst": {
+  "1qchE0sf": "?",
+  "3HriTp6B": "?",
+  "7wV3QZ80": "?",
+  "em5hx4FX": "?",
+  "L0MX7edB": "?",
+  "o7Ynu1XP": "?",
+  "6tyb58Kc": "?",
+  "Y9H6TWnv": "?",
+  "sa8Ewx3H": "?",
+  "a71oxzCH": "?",
+  "5giCMUd2": "?",
+  "f8vk4JrD": "?",
+  "T9Apq5fS": "?"
+ },
+ "StaticUnitSkillSublimationMst": {
+  "1qchE0sf": "StaticUnitId",
+  "yjY4GK3X": "SkillType",
+  "1MH7Na23": "FirstTargetId",
+  "6bHxDEL0": "CurrentTergetid"
+ },
+ "HarvestDetailInfo": {
+  "N3hB0CwE": "HarvestID",
+  "9GIvAQC2": "HarvestNum",
+  "1Fa7rL5R": "HarvestInfo"
+ },
+ "EncountInfo": {
+  "qo3PECw6": "+0x24",
+  "YzGa63QM": "EncountFieldID",
+  "2fY1IomW": "+0x28",
+  "h4Sjf96p": "EncountNum",
+  "Z0EN6jSh": "+0x30",
+  "xqartN26": "+0x2c",
+  "6Yc4RkdM": "+0x34",
+  "9BetM2Ds": "+0x38",
+  "MZn8LC6H": "+0x50",
+  "g4voc2Aw": "+0x68",
+  "Vf5DGw07": "+0xe0",
+  "4K8t5dVh": "+0xf8",
+  "V2mCH5UR": "BattleScriptInfo",
+  "14FMQseU": "EnableEscape"
+ },
+ "ScenarioBattleInfo": {
+  "ja07xgLF": "ScenarioBattleID",
+  "2fY1IomW": "BattleGroupID",
+  "Z0EN6jSh": "DispOrder",
+  "xqartN26": "MonsterID",
+  "6Yc4RkdM": "PartsNum",
+  "9BetM2Ds": "DropInfo",
+  "MZn8LC6H": "DropRareInfo",
+  "g4voc2Aw": "DropUniqueInfo",
+  "Vf5DGw07": "UnitDropInfo"
+ },
+ "StoryEventMst": {
+  "4SWuwc0M": "StoryEventId",
+  "Lxj5u3WB": "LocationType",
+  "6uIYE15X": "TargetId",
+  "25oxcKwN": "TargetParams",
+  "8aVAUgN5": "SwitchControll"
+ },
+ "MissionResumeInfo": {
+  "qo3PECw6": "?",
+  "LJas52VE": "?",
+  "8prQv5nz": "?",
+  "Gh92V3Tx": "?",
+  "YJah04ud": "?",
+  "6VA3jNPn": "?",
+  "PMp0Af1d": "?",
+  "ATkxpa3b": "?",
+  "s654exed": "?",
+  "7RvvpruU": "?",
+  "pvS5A4kE": "?",
+  "UTRQvH1q": "?",
+  "i1kVPwjL": "?"
+ },
+ "EventPointLog": {
+  "9qh17ZUf": "UserName",
+  "eAUJK1E3": "MonsterName",
+  "7dkQA0K4": "MonsterLevel",
+  "B9kH3XtP": "Damage"
+ },
+ "MissionResult": {
+  "p1K5NecV": "+0x118",
+  "kcb0tsM6": "?",
+  "wuUakq71": "?",
+  "16LQuC5r": "?",
+  "kWb1Q7NT": "?",
+  "8CfoLQv5": "?",
+  "L1uwe36k": "?",
+  "xF9Sr1a6": "?",
+  "81fnjKLw": "?",
+  "34pqHBIC": "?",
+  "2U05aV9Z": "?",
+  "Z6yB9eYd": "?",
+  "JHMit30L": "?",
+  "3imo7rf4": "?",
+  "0w6yHTEz": "?",
+  "aqH0nm3Y": "?",
+  "Sp7fF6I9": "?",
+  "Iyx9Bos7": "?",
+  "E6kmo39Q": "?",
+  "3ueDCf8Y": "?",
+  "02aARqrv": "?",
+  "VZ8DSco1": "?",
+  "ypU1T0kR": "?",
+  "2LqvowY8": "?",
+  "Z7G0yxXe": "?",
+  "Mh1BA4uv": "?",
+  "30u6XYiB": "?",
+  "95JxZzuG": "?",
+  "EWmQy52k": "?",
+  "XMgu7qE0": "?",
+  "1Z2TD5ai": "?",
+  "7rA9WGQe": "?",
+  "f15LmK2t": "+0x178",
+  "7a1Ugx4e": "?",
+  "t4v2o0zM": "?",
+  "PB3vLE2r": "?",
+  "N0pcA34o": "?",
+  "1UCrP06E": "?",
+  "wQhu9G7n": "?",
+  "87eBbJsL": "?",
+  "az9cSK0Q": "?",
+  "ZGSr7T06": "?",
+  "PmI3Ta5U": "?",
+  "NCFk6Zv1": "?",
+  "aK4k1PvY": "?",
+  "rw10CLoG": "?",
+  "YJ4E06Mt": "?",
+  "REB5tAL9": "?",
+  "Ym8F0ndw": "?",
+  "ERJa3SL5": "?",
+  "9ibA0nq4": "?",
+  "V1X7tjBv": "?",
+  "04yIhXME": "?",
+  "JmUQ5Kf7": "?",
+  "Qic38SuC": "?",
+  "A90DrNfp": "?",
+  "eAM5B1qt": "?",
+  "GfQmi4h5": "?",
+  "rxz6nXY3": "?",
+  "Vy9YXBE7": "?",
+  "LCy3zk4F": "?",
+  "qdhWF7z9": "?",
+  "42dKqYHe": "?",
+  "q5VCK8mg": "?",
+  "7WKI46jg": "?"
+ },
+ "sgUserMissionLock": {
+  "vUCf4Rw3": "?",
+  "zI5a9LPo": "?",
+  "N6hVhvgf": "?"
+ },
+ "MissionPhaseMst": {
+  "qo3PECw6": "MissionID",
+  "6v7y3QcJ": "PhaseNum",
+  "gou39JeI": "PhaseType",
+  "q4f9IdMs": "FileInfo",
+  "i2ar9yXM": "BeforeEffectType",
+  "5LZN8C9I": "AfterEffectType",
+  "YS9kfCX7": "BgmResourceID",
+  "DYTx1Is3": "BattleBgID",
+  "T03qgLWA": "ContinuePermit",
+  "2fY1IomW": "BattleGroupID",
+  "6uIYE15X": "TargetId",
+  "V2mCH5UR": "BattleScriptId",
+  "juA0Z4m7": "SwitchInfo",
+  "1C7GDEv4": "SwitchNonInfo",
+  "J9gafF0t": "BackSceneType",
+  "4K8t5dVh": "UnawaresFlg",
+  "wTMK0x5p": "?",
+  "Us0znif6": "RerunPermitFlg",
+  "k6Y8ysMA": "TurnLimit"
+ },
+ "RestrictionsMissionInfo": {
+  "qo3PECw6": "MissionID",
+  "08MuyfqD": "TermExeCnt",
+  "HXc84WT2": "ResetCnt"
+ },
+ "sgMissionLock": {
+  "qo3PECw6": "?",
+  "A31PNXmN": "?",
+  "kHlsIdXd": "?",
+  "ltdHIcO9": "?"
+ },
+ "WaveBattleInfo": {
+  "qo3PECw6": "+0x24",
+  "6v7y3QcJ": "PhaseNum",
+  "pIHCrf40": "WaveNum",
+  "2fY1IomW": "+0x28",
+  "xqartN26": "+0x2c",
+  "Z0EN6jSh": "+0x30",
+  "6Yc4RkdM": "+0x34",
+  "9BetM2Ds": "+0x38",
+  "MZn8LC6H": "+0x50",
+  "g4voc2Aw": "+0x68",
+  "3frn4ILX": "+0x80",
+  "IRf10dwx": "+0x98",
+  "ATM35pjf": "+0xb0",
+  "e5xoiC84": "+0xc8",
+  "Vf5DGw07": "+0xe0"
+ },
+ "sgCommunityDungeonMst": {
+  "U9iHsau3": "?",
+  "afBAFZGP": "?"
+ },
+ "EncountFieldMst": {
+  "YzGa63QM": "?",
+  "qw8kK9Pc": "?",
+  "xHZj7Va5": "?",
+  "b6PwoB37": "?",
+  "ATkxpa3b": "?",
+  "s654exed": "?"
+ },
+ "NoticeScheduleMst": {
+  "2y4gwuoq": "ScheduleId",
+  "1X65WPLU": "Url",
+  "6uvHX2JG": "Description",
+  "7DTnc2Lt": "ImageInfo",
+  "VjJQ51uG": "StartDate",
+  "m8ivD4NX": "EndDate",
+  "dIPkNn61": "OpenSwitchId"
+ },
+ "NoticeMst": {
+  "td06MKEX": "NoticeId",
+  "5GNraZM0": "NoticeType",
+  "i4Bb9ySk": "NoticeTab",
+  "1fKgZk2I": "NoticeIconType",
+  "15Y3fBmF": "Caption",
+  "w7VR6ypY": "Priority",
+  "1d8R5ajV": "DispDate",
+  "VjJQ51uG": "StartDate",
+  "m8ivD4NX": "EndDate",
+  "o6n5aQ8C": "NewStartDate",
+  "9miE75sp": "NewEndDate",
+  "5r8HSq1N": "OpenStartDate",
+  "M9ZKJY3w": "OpenEndDate",
+  "DSJpb89M": "OpenDescriptionate",
+  "oIra47LK": "PageType",
+  "1X65WPLU": "Url",
+  "QLfe23bu": "SwitchIndex",
+  "I2PbiZ1f": "PopupStartDate",
+  "GTESVt57": "PopupEndDate",
+  "7DUC49n8": "Movie",
+  "qo3PECw6": "MissionId",
+  "8amsKpQ2": "PopupFlg",
+  "52ihocTI": "NoticeNondispFlg"
+ },
+ "CraftResultInfo": {
+  "staFu8U1": "RecipeBookId",
+  "MpNE6gB5": "RecipeId",
+  "jsvoa0I2": "ItemInfo",
+  "MHNbK26X": "ByproductInfo",
+  "nM63Zvtp": "ExLearnAbility"
+ },
+ "RecipePickupScheduleMst": {
+  "MpNE6gB5": "RecipeId",
+  "VjJQ51uG": "StartDate",
+  "m8ivD4NX": "EndDate"
+ },
+ "OpeCraft": {
+  "MHNbK26X": "?"
+ },
+ "RecipeMst": {
+  "MpNE6gB5": "RecipeId",
+  "gak9Gb3N": "CraftId",
+  "Z0EN6jSh": "DispOrder",
+  "6uIYE15X": "TargetId",
+  "Qy5EvcK1": "Possession",
+  "M5VLKe2F": "Time",
+  "HS7V6Ww1": "Material",
+  "7UR4J2SE": "Gil",
+  "s7AwUk10": "SwitchOpen",
+  "t4Yi1e7B": "SwitchNew",
+  "VC9F3eJn": "+0x68",
+  "SKz5q4NQ": "BaseMaterial",
+  "bJ2nKT7A": "IsAwake"
+ },
+ "UserCraftInfo": {
+  "gak9Gb3N": "CraftId",
+  "6ukvMSg9": "No",
+  "1J7WnqxL": "JoinReason",
+  "MpNE6gB5": "RecipeId",
+  "f5De4ZpL": "StartTime",
+  "qpUQ7cE8": "EndTime",
+  "nRHg3K2h": "DiaCharge",
+  "MN1g2DBs": "?"
+ },
+ "RbForbiddenInfoMst": {
+  "I0YW6Piv": "FrobiddenRuleId",
+  "G4L0YIB2": "?",
+  "6uvHX2JG": "?",
+  "4JZgSr3A": "AbilityGroupId"
+ },
+ "RbRankingStateInfo": {
+  "S3rek7hC": "SeasonId",
+  "m9A4tK2r": "SeasonState",
+  "3HbFrqo5": "TermType",
+  "BGFw7qi4": "SumStartDate",
+  "2oL4dNFy": "SumEndDate",
+  "0dh7yRIN": "InAggregateMessage",
+  "4yT7FUqj": "BannerInfo",
+  "td06MKEX": "NoticeId"
+ },
+ "RbRankingListInfo": {
+  "3HbFrqo5": "?",
+  "8s9wNSpd": "?",
+  "CLg9j1sh": "?"
+ },
+ "RbDefineMst": {
+  "e0vXJNk8": "?",
+  "4bTp5IoP": "?",
+  "w97U1BmN": "?",
+  "TN5aEPY3": "?",
+  "T3RIcS1D": "?",
+  "n2S8Q1EP": "?",
+  "a6UxN5fs": "?",
+  "3DW49rBq": "?",
+  "i0d9hFAN": "?"
+ },
+ "RbMatchingListInfo": {
+  "TI6deE8P": "?"
+ },
+ "OpeRbInfo": {
+  "S3rek7hC": "?",
+  "o8RDmSI9": "?",
+  "Q03VHyjm": "?"
+ },
+ "RbAiPatternMst": {
+  "UE3vKA5y": "RbAiPatternId",
+  "G4L0YIB2": "Name",
+  "ixDq7yJ8": "Rate",
+  "1Pa3iCFL": "AiInfo"
+ },
+ "RbTradeBoardGroupMst": {
+  "CIE1rky2": "BoardGroupId",
+  "35iR6h0V": "BoardInfo",
+  "G4L0YIB2": "Name",
+  "VjJQ51uG": "StartData",
+  "m8ivD4NX": "EndData"
+ },
+ "RbResumeInfo": {
+  "S3rek7hC": "?",
+  "o8RDmSI9": "?",
+  "uC8E0opI": "?"
+ },
+ "RbTradeBoardMst": {
+  "6m4Rn5jd": "BoardId",
+  "dX6cor8j": "?"
+ },
+ "RbBonusRuleMst": {
+  "xg7kuY0d": "RbBonusId",
+  "G4L0YIB2": "?",
+  "6uvHX2JG": "?",
+  "ID4bk9wZ": "TargetBonusId"
+ },
+ "RbResult": {
+  "GA1D6XIC": "?",
+  "Pch7J9Ty": "?",
+  "2q7sZreS": "?",
+  "42GLsTok": "?",
+  "PDi5wos8": "?",
+  "k9pWH78Z": "?",
+  "7SPHKY1j": "?"
+ },
+ "Header": {
+  "dNrSy63V": "?",
+  "xFQj8of5": "?"
+ },
+ "BannerScheduleMst": {
+  "fSxqkF10": "?",
+  "VjJQ51uG": "?",
+  "m8ivD4NX": "?"
+ },
+ "PictureStoryMst": {
+  "2Gszu9xN": "PictureStoryID",
+  "Z0EN6jSh": "Disporder",
+  "w7VR6ypY": "Priority",
+  "G4L0YIB2": "?",
+  "r3s2vGfq": "PictureInfo",
+  "juA0Z4m7": "SwitchInfo",
+  "1C7GDEv4": "SwitchNonInfo",
+  "Hb8v3xnI": "UseCase",
+  "UV40fcZK": "HelpDisp",
+  "jt40vw8A": "?"
+ },
+ "AllResourceVersionMst": {
+  "9ZCEWn0z": "?",
+  "wM9AfX6I": "?",
+  "D0f6Cn7Q": "?",
+  "dT2gJ1vH": "?"
+ },
+ "Message": {
+  "D8aznm56": "?",
+  "5oHZM9zK": "?",
+  "Wk1v6upb": "?",
+  "8o6GLMTw": "?"
+ },
+ "IconMst": {
+  "0HUPxDf1": "?",
+  "qtkvrS60": "?"
+ },
+ "sgOfferwallInfo": {
+  "k9HTEHXo": "?",
+  "ymJ7NOBp": "?"
+ },
+ "sgGeneralPopupScheduleMst": {
+  "zpbbqkVv": "?",
+  "w7VR6ypY": "?",
+  "VjJQ51uG": "?",
+  "m8ivD4NX": "?"
+ },
+ "ResourceSizeMst": {
+  "9ZCEWn0z": "?"
+ },
+ "ServerTimeInfo": {
+  "cnopoBWZ": "?"
+ },
+ "ResourceVersionMst": {
+  "9ZCEWn0z": "?",
+  "wM9AfX6I": "?",
+  "D0f6Cn7Q": "?",
+  "dT2gJ1vH": "?"
+ },
+ "MapResourceVersion": {
+  "Nnb20keZ": "?",
+  "wM9AfX6I": "?",
+  "D0f6Cn7Q": "?",
+  "dT2gJ1vH": "?",
+  "null": "?"
+ },
+ "VersionInfo": {
+  "a4hXTIm0": "?",
+  "wM9AfX6I": "?",
+  "dT2gJ1vH": "?",
+  "D0f6Cn7Q": "?",
+  "null": "?"
+ },
+ "HomeBgmScheduleMst": {
+  "9YX8HwbR": "+0x24",
+  "Aq7xs5eI": "+0x28",
+  "VjJQ51uG": "+0x30",
+  "m8ivD4NX": "+0x38"
+ },
+ "sgOfferwallResourceInfo": {
+  "QVIfbBU7": "?"
+ },
+ "ResourceVersionMstLocalize": {
+  "9ZCEWn0z": "?",
+  "OzT5lSz3": "?",
+  "": "?"
+ },
+ "FunctionMst": {
+  "G1nfeht7": "FunctionId",
+  "5U0bAqgR": "DispLabel",
+  "juA0Z4m7": "SwitchInfo"
+ },
+ "TickerMst": {},
+ "AppVersionInfo": {
+  "Wk1v6upb": "?",
+  "1X65WPLU": "?"
+ },
+ "SignalKey": {
+  "qrVcDe48": "?"
+ },
+ "sgGeneralPopupMst": {
+  "zpbbqkVv": "?",
+  "G4L0YIB2": "?",
+  "fD4MPefF": "?",
+  "MMfP6ppG": "?",
+  "br61hsM7": "?",
+  "6RowZDu0": "?",
+  "tJC7WTHD": "?",
+  "tHW7bpLg": "?",
+  "hXs4sBEh": "?",
+  "dX6cor8j": "?"
+ },
+ "OpeModelChange": {
+  "N2PkD9sy": "?"
+ },
+ "ShopMst": {
+  "gdR2tJI9": "ShopId",
+  "G4L0YIB2": "?",
+  "8f7mxN3j": "UseDia",
+  "xHZj7Va5": "Param"
+ },
+ "InitInfo": {},
+ "EnvUrlMst": {
+  "gu8McTA6": "?",
+  "1X65WPLU": "?"
+ },
+ "GameSetting": {
+  "P_GS_CDN_PATH": "?",
+  "P_GS_EVENT_PATH": "?",
+  "P_GS_FB_INVITE": "?",
+  "P_GS_FEATURE_FRESVII_COMMUNITY": "?",
+  "P_GS_FEATURE_FRESVII_VIDEO": "?",
+  "P_GS_FEATURE_HOME_MARQUEE": "?",
+  "P_GS_FEATURE_EXPEDITION": "?",
+  "P_GS_NOTICE_HOST_SERVER": "?",
+  "P_GS_ACTIVE_LANGUAGES": "?",
+  "P_GS_APPURL_FB": "?",
+  "P_GS_APPURL_KKT": "?",
+  "P_GS_APPURL_LINE": "?",
+  "P_GS_APPURL_TWITTER": "?",
+  "P_GS_APPURL_WA": "?",
+  "P_GS_NOTICE_STATIC": "?",
+  "P_GS_BANNER_PATH": "?",
+  "P_GS_LOGIN_BANNER_VERSION": "?",
+  "P_GS_APPURL_CMN": "?",
+  "P_GS_APP_ENV": "?"
+ },
+ "ResourceMapSizeMst": {
+  "Nnb20keZ": "?"
+ },
+ "DiamondMst": {
+  "D7FX3MYh": "DiamondId",
+  "mTxF8a3D": "?",
+  "dqxoMX75": "?",
+  "K1G4fBjF": "Platform",
+  "TzvJwA60": "ProductId",
+  "AOHRcCC2": "Price",
+  "FBjo93gK": "Amount",
+  "T7sah9rc": "DiaPay",
+  "cb3WmiD0": "DiaFree",
+  "96ej0dxb": "?",
+  "hnLD21Gs": "SaleState",
+  "Z0EN6jSh": "DispOrder"
+ },
+ "sgMissionCollaborative": {
+  "qo3PECw6": "?"
+ },
+ "slotgame::SgSlotInfo": {
+  "G4L0YIB2": "?",
+  "fm9U2pj3": "?",
+  "VjJQ51uG": "?",
+  "m8ivD4NX": "?",
+  "CfyjQF3x": "?",
+  "UjHZTY2a": "?",
+  "mRrsVG2k": "?",
+  "g7trqyVV": "?",
+  "Kdnj8NNm": "?",
+  "1X65WPLU": "?",
+  "UaqfQkFm": "?",
+  "AKZVV2AC": "?",
+  "0GgK6ytT": "?"
+ },
+ "slotgame::SgSlotLot": {
+  "fm9U2pj3": "?",
+  "KNEAc5Fj": "?",
+  "5WLqxwKW": "?",
+  "Wm6DtLEf": "?",
+  "H3z5VrGX": "?",
+  "u2nnmX5Q": "?",
+  "gRTA9F5B": "?",
+  "4wpA5AdA": "?",
+  "8fQDjH26": "?",
+  "AWSZD4f3": "?",
+  "5UeEwjmk": "?",
+  "9mWt48ZV": "?"
+ },
+ "slotgame::SgMiniGameSlotAchievementMst": {
+  "ZDRMRXvQ": "iniGameSlotAchievementMst",
+  "5UeEwjmk": "iniGameSlotAchievementMst",
+  "fm9U2pj3": "iniGameSlotAchievementMst",
+  "uZmJazwG": "iniGameSlotAchievementMst"
+ },
+ "slotgame::SgMiniGameSlotAchievementRewardMst": {
+  "je8xs64v": "+0x24",
+  "dX6cor8j": "+0x28"
+ },
+ "slotgame::SgMiniGameSlotRankLotMst": {
+  "KNEAc5Fj": "iniGameSlotRankLotMst",
+  "fm9U2pj3": "iniGameSlotRankLotMst",
+  "52KBR9qV": "iniGameSlotRankLotMst",
+  "nmxaz9wP": "iniGameSlotRankLotMst",
+  "5WLqxwKW": "iniGameSlotRankLotMst",
+  "ixDq7yJ8": "iniGameSlotRankLotMst",
+  "awyK3a8B": "iniGameSlotRankLotMst",
+  "RLjThy9w": "iniGameSlotRankLotMst",
+  "TRx4cZHs": "iniGameSlotRankLotMst"
+ },
+ "slotgame::SgMiniGameSlotRewardMst": {
+  "nAmvpxsx": "+0x24",
+  "dX6cor8j": "+0x28"
+ },
+ "sgExpdAchievementInfoList": {
+  "k60s8T42": "?",
+  "p1H8307H": "?",
+  "3JND4wjr": "?",
+  "23tA3948": "?"
+ },
+ "sgExpdAchievementInfo": {
+  "92l3W8pW": "?",
+  "edd6db2H": "?",
+  "O82h92n5": "?"
+ },
+ "sgExpdDifficultyMst": {
+  "Up7229W2": "?",
+  "57oY53S5": "?",
+  "G4L0YIB2": "?",
+  "7Ac7722s": "?",
+  "2A07z50y": "?"
+ },
+ "sgExpdMst": {
+  "Ko86047K": "?",
+  "sZ4964o7": "?",
+  "Tr827450": "?",
+  "sx4kyW0i": "?",
+  "G4L0YIB2": "?",
+  "7LIoPpG9": "?",
+  "fh31sk7B": "?",
+  "PC97pWQj": "?",
+  "9NBV1XCS": "?",
+  "Pn5w9dfh": "?",
+  "aP17413E": "?",
+  "Xs627g95": "?",
+  "9Fg19502": "?",
+  "8s85O72e": "?",
+  "kN017582": "?",
+  "Kxx2fFgK": "?",
+  "7utfhGQa": "?",
+  "Up7229W2": "?",
+  "0": "?",
+  "Y7fa7225": "?",
+  "fH306N14": "?",
+  "sO308L0M": "?",
+  "4Ya160s7": "?",
+  "5Yn160s8": "?",
+  "C2Hani5g": "?"
+ },
+ "sgExpdQuestInfo": {
+  "q3D53k94": "?",
+  "Ko86047K": "?",
+  "7mA422N6": "?",
+  "Tx6MGkJ1": "?",
+  "2CL6pZmE": "?",
+  "3JND4wjr": "?",
+  "Sf2m961q": "?",
+  "mqbn4Gdm": "?",
+  "O82h92n5": "?",
+  "2A6fYiEC": "?"
+ },
+ "sgExpdQuestRefresh": {
+  "NB9uKefC": "?"
+ },
+ "sgExpdResultInfo": {
+  "Ra7qY74q": "?",
+  "33ZM4Wyw": "?",
+  "7x8K23fx": "?"
+ }
+}

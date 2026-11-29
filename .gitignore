@@ -1,0 +1,16 @@
+# build outputs
+*.o
+*.elf
+EBOOT.PBP
+PARAM.SFO
+__pycache__/
+*.pyc
+# game data: never goes in the repository
+FFBEBATTLE/
+FFBEPSP/
+*.iso
+*.cpk
+*.pak
+*.fmv
+save*.dat
+slot*.dat
