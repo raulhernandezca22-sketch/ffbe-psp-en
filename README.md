@@ -130,3 +130,9 @@ License), chosen because it looks like the game's and reads well on the PSP.
 Thanks to [Elvlin/exvius-offline](https://github.com/Elvlin/exvius-offline),
 [DaddyRaegen/ffbe_asset_dump](https://github.com/DaddyRaegen/ffbe_asset_dump) and the
 [pspdev](https://github.com/pspdev) team.
+
+## Support the author
+
+This project is free and always will be. If you like my work in general and want to help me keep creating, you
+can support me at [ko-fi.com/cabraman](https://ko-fi.com/cabraman). It's a personal, voluntary tip: not a payment
+for this project, and it doesn't unlock anything.
