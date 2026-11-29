@@ -26,6 +26,18 @@ don't have to download the ~18 GB of packages) and runs the tools in order. At t
 (`EBOOT.PBP` and `ui/font.uif`) or your own build into `FFBEBATTLE`; how to put it on the PSP or PPSSPP is in
 [INSTALLATION.md](INSTALLATION.md).
 
+## If the build fails
+
+- **Run the same command again.** Every stage reuses what it already downloaded, so it picks up where it stopped.
+  To repeat only one stage: `--etapas sprites` (stages: indice, mst, datos, sprites, batalla, mapas, sonido,
+  interfaz, videos).
+- On Windows use `python` instead of `python3`, and install Git for Windows, curl (included in Windows 10/11) and
+  ffmpeg, all reachable from the PATH. The script checks all this before starting and tells you what's missing.
+- `git checkout ... returned non-zero exit status 255` in the sprites stage (Windows): fixed on Nov 29, 2026.
+  Update `tools/` (download the repo again or `git pull`) and run the same command: it now retries, downloads in
+  small batches and, if some event monster still won't download, carries on without it.
+- When you open an Issue, attach the full console output.
+
 ## Automated stages
 
 | Stage | What it does | Status |

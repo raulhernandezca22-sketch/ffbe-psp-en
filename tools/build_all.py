@@ -92,6 +92,37 @@ def stage_datos(repo, work, out):
 DUMP = 'https://github.com/DaddyRaegen/ffbe_asset_dump'
 
 
+GIT_OPTS = ['-c', 'core.longpaths=true', '-c', 'http.version=HTTP/1.1']   # Windows: rutas largas y HTTP/2 inestable
+
+
+def git_dump(dump, *args, intentos=3):
+    """git sobre el volcado con reintentos; devuelve True si salió bien (imprime el motivo si no)."""
+    for n in range(intentos):
+        r = subprocess.run(['git', *GIT_OPTS, '-C', dump, *args], capture_output=True, text=True)
+        if r.returncode == 0:
+            return True
+        err = (r.stderr or r.stdout).strip().splitlines()
+        motivo = err[-1] if err else f'código {r.returncode}'
+        print(f'    git falló (intento {n + 1}/{intentos}): {motivo}', flush=True)
+        time.sleep(3 * (n + 1))
+    return False
+
+
+def checkout_dump(dump, paths, lote=50):
+    """Baja del volcado (clon parcial) solo los archivos pedidos, en lotes chicos. Si un lote falla prueba archivo
+    por archivo; los que no bajan se saltan (son monstruos de eventos, opcionales). Se puede volver a correr: lo
+    que ya está en disco no se pide otra vez. Devuelve la lista de los que fallaron."""
+    fallidos = []
+    for k in range(0, len(paths), lote):
+        pend = [p for p in paths[k:k + lote] if not os.path.exists(os.path.join(dump, p))]
+        if not pend or git_dump(dump, 'checkout', 'HEAD', '--', *pend):
+            continue
+        for p in pend:
+            if not git_dump(dump, 'checkout', 'HEAD', '--', p, intentos=2):
+                fallidos.append(p)
+    return fallidos
+
+
 def missing_monsters(dump, paks):
     """Los monstruos del volcado público que no vienen en los .cpk del repo (los de eventos de Global)."""
     sys.path.insert(0, HERE)
@@ -121,8 +152,11 @@ def stage_sprites(repo, work, out):
     shutil.rmtree(fbu('monsters'), ignore_errors=True)   # ya empacados: ~2 GB menos
     # monstruos de eventos de Global que no están en los .cpk del repo: el volcado público los trae sueltos
     dump = os.path.join(work, 'ffbe_asset_dump')
-    if not os.path.isdir(dump):
-        subprocess.run(['git', 'clone', '--filter=blob:none', '--no-checkout', DUMP, dump], check=True)
+    if not os.path.isdir(os.path.join(dump, '.git')):
+        shutil.rmtree(dump, ignore_errors=True)   # un clon a medias de otra corrida
+        if subprocess.run(['git', *GIT_OPTS, 'clone', '--filter=blob:none', '--no-checkout', DUMP, dump]).returncode:
+            raise SystemExit('falló git clone del volcado DaddyRaegen/ffbe_asset_dump: revisa tu conexión y vuelve '
+                             'a correr el mismo comando (sigue donde se quedó)')
     ids = missing_monsters(dump, o('monsters'))
     print(f'    {len(ids)} monstruos del volcado')
     if ids:
@@ -130,8 +164,11 @@ def stage_sprites(repo, work, out):
                              'monster_animated_csv'], capture_output=True, text=True).stdout.split()
         want = {str(i) for i in ids}
         paths = [n for n in ls if n.rsplit('_', 1)[-1].split('.')[0] in want]
-        for k in range(0, len(paths), 200):
-            subprocess.run(['git', '-C', dump, 'checkout', 'HEAD', '--', *paths[k:k + 200]], check=True)
+        fallidos = checkout_dump(dump, paths)
+        if fallidos:
+            print(f'    aviso: {len(fallidos)} de {len(paths)} archivos del volcado no se pudieron bajar; se sigue sin '
+                  'esos monstruos de eventos. Para reintentarlos, vuelve a correr la etapa sprites más tarde.')
+    if ids and len(fallidos) < len(paths):
         run(tool('convert_units.py'), dump, fbu('monsters2'), '--kind', 'monster', '--scale', '0.75')
         run(tool('pack_units.py'), fbu('monsters2'), o('monsters'), '--max-mb', '23', '--name', 'monsters2')
         shutil.rmtree(fbu('monsters2'), ignore_errors=True)   # ya empacados: ~2 GB menos
@@ -322,6 +359,31 @@ STAGES = {'indice': stage_indice, 'mst': stage_mst, 'datos': stage_datos, 'sprit
           'interfaz': stage_interfaz, 'videos': stage_videos}
 
 
+def requisitos(repo, salida, etapas):
+    """Revisa antes de empezar lo que más falla al armar (en inglés y español: el aviso lo lee cualquiera)."""
+    malos = []
+    if sys.version_info < (3, 10):
+        malos.append(f'Python 3.10+ needed / se necesita Python 3.10+ (tienes {sys.version.split()[0]})')
+    for mod, pip in (('PIL', 'pillow'), ('numpy', 'numpy')):
+        try:
+            __import__(mod)
+        except ImportError:
+            malos.append(f'missing Python module / falta el módulo: {pip}  ->  python -m pip install {pip}')
+    progs = ['git', 'curl'] + (['ffmpeg'] if {'sonido', 'videos'} & set(etapas) else [])
+    for prog in progs:
+        if not shutil.which(prog):
+            malos.append(f'missing program / falta el programa: {prog} (must be in PATH / debe estar en el PATH)')
+    if not os.path.isfile(os.path.join(repo, 'data', 'latest.json')):
+        malos.append(f'"{repo}" is not a clone of Elvlin/exvius-offline (no data/latest.json) / no es un clon de '
+                     'exvius-offline: git clone https://github.com/Elvlin/exvius-offline REPO')
+    if malos:
+        raise SystemExit('Cannot start / no se puede empezar:\n  - ' + '\n  - '.join(malos))
+    libre = shutil.disk_usage(os.path.dirname(os.path.abspath(salida)) or '.').free / 2**30
+    if libre < 30:
+        print(f'aviso / warning: only {libre:.0f} GB free, the full build needs ~30 GB / solo hay {libre:.0f} GB '
+              'libres y todo el armado necesita ~30 GB')
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('repo')
@@ -329,10 +391,15 @@ def main():
     ap.add_argument('--trabajo', default=None, help='carpeta para lo bajado (por defecto SALIDA/../_trabajo)')
     ap.add_argument('--etapas', default=','.join(STAGES))
     a = ap.parse_args()
-    work = a.trabajo or os.path.join(os.path.dirname(os.path.abspath(a.salida)), '_trabajo')
+    etapas = a.etapas.split(',')
+    malas = [e for e in etapas if e not in STAGES]
+    if malas:
+        raise SystemExit(f'unknown stage / etapa desconocida: {", ".join(malas)} (valid / válidas: {", ".join(STAGES)})')
+    requisitos(a.repo, a.salida, etapas)
+    work =a.trabajo or os.path.join(os.path.dirname(os.path.abspath(a.salida)), '_trabajo')
     os.makedirs(work, exist_ok=True)
     os.makedirs(a.salida, exist_ok=True)
-    for name in a.etapas.split(','):
+    for name in etapas:
         print(f'== {name}')
         STAGES[name](a.repo, work, a.salida)
     print('listo:', a.salida)
