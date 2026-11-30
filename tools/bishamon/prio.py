@@ -64,8 +64,8 @@ if a.missions and a.repo:
                             for s in list(range(fs, fs + sc)) + list(range(fs + sc, fs + sc + 2 * rs, 2)):
                                 mon, = struct.unpack_from('<I', mb, off[7] + s * 8)
                                 if mon not in mons: mons.append(mon)
-    lines = open(Path(a.repo) / 'F_MONSTER_PARTS_MST.tsv', encoding='utf8').read().split('\n')
-    fields = json.loads(lines[0][2:])['fields']
+    lines = open(Path(a.repo) / 'F_MONSTER_PARTS_MST.tsv', encoding='utf8').read().replace('\r\n', '\n').split('\n')
+    fields = json.loads(lines[0].lstrip('#').strip())['fields']
     skills = {}
     for line in lines[1:]:
         if not line: continue

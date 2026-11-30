@@ -160,8 +160,8 @@ def ndjson(path: Path):
 
 
 def phase_rows(server: Path):
-    lines = (server / 'content/battle/F_MISSION_PHASE_MST.tsv').read_text(encoding='utf-8').split('\n')
-    fields = json.loads(lines[0][2:])['fields']
+    lines = (server / 'content/battle/F_MISSION_PHASE_MST.tsv').read_text(encoding='utf-8').replace('\r\n', '\n').split('\n')
+    fields = json.loads(lines[0].lstrip('#').strip())['fields']
     return [dict(zip(fields, line.split('\t'))) for line in lines[1:] if line]
 
 

@@ -233,6 +233,8 @@ El usuario quiere que **todo el contenido sea 100 % fiel** al juego del reposito
 
 - **Armado en Windows (29 nov 2026)**. El clon parcial (`--filter=blob:none`) baja cada blob al hacer `checkout`, así que un lote grande es una descarga larga que en Windows puede cortarse (git sale con 255). `build_all.py` ahora baja en lotes chicos con reintentos, sigue sin los monstruos que no bajen y revisa los requisitos antes de empezar (ver DESARROLLO.md).
 
+- **Cambios de formato del repo de Elvlin (30 nov 2026)**. exvius-offline se sigue actualizando (v0.1.93) y puede cambiar detalles de sus archivos sin aviso; las herramientas deben leerlos con tolerancia (cabecera `#{`/`# {`, CRLF). Cuando un tester reporta una falla del armado, lo primero es bajar la versión nueva de exvius-offline y correr las etapas contra ella.
+
 ## Lista de pendientes (26 nov 2026)
 - **Para el repositorio de GitHub del final (pedido del usuario, 27 nov 2026)**: anotar entre las características de esta versión que las copias extra de una unidad no se suben de nivel por separado: cada unidad (por rareza) tiene un solo nivel, equipo y confianza, y las copias de más solo sirven de material (fusionar, despertar con su prisma, convertir, vender).
 - **Pedido del usuario para el final del proyecto (27 nov 2026)**: agregar una manera extra de ganar lapis, más activa y no necesariamente fácil, pero que dé muchos más lapis, para seguir partidas perdidas y para las invocaciones de los estandartes. Sería una idea del usuario, no del original: documentarla como tal (o en la rama de ideas del usuario).

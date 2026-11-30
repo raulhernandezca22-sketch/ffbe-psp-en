@@ -43,8 +43,8 @@ def ndjson(path: Path):
 
 def tsv(path: Path) -> list[dict]:
     """Las TSV del repo: primera línea "# {json con fields}", luego filas separadas por tabuladores."""
-    lines = path.read_text(encoding='utf8').split('\n')
-    fields = json.loads(lines[0][2:])['fields']
+    lines = path.read_text(encoding='utf8').replace('\r\n', '\n').split('\n')
+    fields = json.loads(lines[0].lstrip('#').strip())['fields']
     return [dict(zip(fields, line.split('\t'))) for line in lines[1:] if line]
 
 

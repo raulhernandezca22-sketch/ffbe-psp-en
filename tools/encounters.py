@@ -36,8 +36,8 @@ NEW_SKILL_BASE = 900_000_000
 
 
 def _tsv(path: Path) -> list[dict]:
-    lines = path.read_text(encoding='utf8').split('\n')
-    fields = json.loads(lines[0][2:])['fields']
+    lines = path.read_text(encoding='utf8').replace('\r\n', '\n').split('\n')
+    fields = json.loads(lines[0].lstrip('#').strip())['fields']
     return [dict(zip(fields, line.split('\t'))) for line in lines[1:] if line]
 
 
