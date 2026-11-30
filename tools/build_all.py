@@ -32,6 +32,7 @@ import shutil
 import subprocess
 import sys
 import time
+from urllib.parse import quote
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -90,6 +91,7 @@ def stage_datos(repo, work, out):
 
 
 DUMP = 'https://github.com/DaddyRaegen/ffbe_asset_dump'
+RAW = 'https://raw.githubusercontent.com/DaddyRaegen/ffbe_asset_dump'
 
 
 GIT_OPTS = ['-c', 'core.longpaths=true', '-c', 'http.version=HTTP/1.1']   # Windows: rutas largas y HTTP/2 inestable
@@ -108,19 +110,41 @@ def git_dump(dump, *args, intentos=3):
     return False
 
 
-def checkout_dump(dump, paths, lote=50):
-    """Baja del volcado (clon parcial) solo los archivos pedidos, en lotes chicos. Si un lote falla prueba archivo
-    por archivo; los que no bajan se saltan (son monstruos de eventos, opcionales). Se puede volver a correr: lo
-    que ya está en disco no se pide otra vez. Devuelve la lista de los que fallaron."""
-    fallidos = []
-    for k in range(0, len(paths), lote):
-        pend = [p for p in paths[k:k + lote] if not os.path.exists(os.path.join(dump, p))]
-        if not pend or git_dump(dump, 'checkout', 'HEAD', '--', *pend):
-            continue
-        for p in pend:
-            if not git_dump(dump, 'checkout', 'HEAD', '--', p, intentos=2):
-                fallidos.append(p)
-    return fallidos
+def dump_ok(f):
+    """Archivo del volcado completo: los .png deben abrir enteros (una descarga cortada no pasa) y nada vacío."""
+    if not os.path.isfile(f) or os.path.getsize(f) == 0:
+        return False
+    if f.endswith('.png'):
+        try:
+            from PIL import Image
+            with Image.open(f) as im:
+                im.load()
+        except Exception:
+            return False
+    return True
+
+
+def checkout_dump(dump, paths, lote=40):
+    """Baja del volcado solo los archivos pedidos. Primero directo por HTTP (raw.githubusercontent.com, con curl y
+    reintentos): en Windows el `git checkout` de un clon parcial a veces no logra pedir los blobs ("unable to read
+    sha1 file"). Lo que no baje así se intenta con git. Se puede volver a correr: solo pide lo que falta o quedó a
+    medias. Devuelve la lista de los que fallaron (monstruos de eventos, opcionales)."""
+    commit = subprocess.run(['git', '-C', dump, 'rev-parse', 'HEAD'], capture_output=True, text=True).stdout.strip()
+
+    def listo(p):
+        return dump_ok(os.path.join(dump, *p.split('/')))
+
+    pend = [p for p in paths if not listo(p)]
+    if pend and commit:
+        for k in range(0, len(pend), lote):
+            cmd = ['curl', '-sS', '-L', '--fail', '--retry', '3', '--retry-delay', '2', '--create-dirs']
+            for p in pend[k:k + lote]:
+                cmd += ['-o', os.path.join(dump, *p.split('/')), f'{RAW}/{commit}/{quote(p)}']
+            subprocess.run(cmd)
+            print(f'    volcado: {min(k + lote, len(pend))}/{len(pend)}', flush=True)
+    for p in [p for p in pend if not listo(p)]:
+        git_dump(dump, 'checkout', 'HEAD', '--', p, intentos=2)
+    return [p for p in paths if not listo(p)]
 
 
 def missing_monsters(dump, paks):
