@@ -113,16 +113,16 @@ def hca_info_and_plain(d: bytes):
 
 
 def encode(wav: Path, start: int, end: int, out: Path, kbps: int) -> int:
-    w = wave.open(str(wav))
-    w.setpos(start)
-    frames = w.readframes(end - start)
+    with wave.open(str(wav)) as w:   # cerrado antes de borrar la carpeta temporal (Windows: WinError 32)
+        w.setpos(start)
+        frames = w.readframes(end - start)
+        nch, rate = w.getnchannels(), w.getframerate()
     part = out.with_suffix('.part.wav')
-    o = wave.open(str(part), 'wb')
-    o.setnchannels(w.getnchannels())
-    o.setsampwidth(2)
-    o.setframerate(w.getframerate())
-    o.writeframes(frames)
-    o.close()
+    with wave.open(str(part), 'wb') as o:
+        o.setnchannels(nch)
+        o.setsampwidth(2)
+        o.setframerate(rate)
+        o.writeframes(frames)
     subprocess.run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-i', str(part), '-ac', '2',
                     '-c:a', 'libmp3lame', '-b:a', f'{kbps}k', '-write_xing', '0', '-id3v2_version', '0',
                     str(out)], check=True)
@@ -137,7 +137,8 @@ def convert(acb: bytes, out: Path, kbps: int) -> dict:
         (td / 'a.hca').write_bytes(hca)
         subprocess.run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-i', str(td / 'a.hca'),
                         '-ac', '2', str(td / 'a.wav')], check=True)
-        n = wave.open(str(td / 'a.wav')).getnframes()
+        with wave.open(str(td / 'a.wav')) as w:
+            n = w.getnframes()
         start = info['delay']
         loop = info['loop']
         if loop and start < loop[0] < loop[1] <= n:

@@ -29,6 +29,7 @@ from __future__ import annotations
 
 import json
 import struct
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -82,8 +83,8 @@ class Acb:
             (td / 'a.hca').write_bytes(hca)
             subprocess.run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-i', str(td / 'a.hca'),
                             '-ac', '1', '-ar', str(RATE), str(td / 'a.wav')], check=True)
-            wv = wave.open(str(td / 'a.wav'))
-            data = wv.readframes(wv.getnframes())
+            with wave.open(str(td / 'a.wav')) as wv:   # cerrado antes de borrar la carpeta (Windows: WinError 32)
+                data = wv.readframes(wv.getnframes())
         k = RATE / info['rate']
         start = int(info['delay'] * k)
         end = min(len(data) // 2, int(info['end'] * k))
@@ -287,26 +288,95 @@ class Acb:
 
 
 _IMA = None
+IMA_STEP = (7, 8, 9, 10, 11, 12, 13, 14, 16, 17, 19, 21, 23, 25, 28, 31, 34, 37, 41, 45, 50, 55, 60, 66, 73, 80, 88,
+            97, 107, 118, 130, 143, 157, 173, 190, 209, 230, 253, 279, 307, 337, 371, 408, 449, 494, 544, 598, 658,
+            724, 796, 876, 963, 1060, 1166, 1282, 1411, 1552, 1707, 1878, 2066, 2272, 2499, 2749, 3024, 3327, 3660,
+            4026, 4428, 4871, 5358, 5894, 6484, 7132, 7845, 8630, 9493, 10442, 11487, 12635, 13899, 15289, 16818,
+            18500, 20350, 22385, 24623, 27086, 29794, 32767)
+IMA_IDX = (-1, -1, -1, -1, 2, 4, 6, 8, -1, -1, -1, -1, 2, 4, 6, 8)
 
 
 def ima():
+    """ima.c compilado con gcc o cc si hay uno (Linux / macOS); si no (Windows casi siempre), None y se usa la
+    versión en Python, que da exactamente los mismos bytes."""
     global _IMA
     if _IMA is None:
-        import ctypes
-        src = Path(__file__).resolve().parent / 'ima.c'
-        lib = Path(tempfile.gettempdir()) / 'ffbe_ima.so'
-        if not lib.exists() or lib.stat().st_mtime < src.stat().st_mtime:
-            subprocess.run(['gcc', '-O2', '-shared', '-fPIC', '-o', str(lib), str(src)], check=True)
-        _IMA = ctypes.CDLL(str(lib))
-    return _IMA
+        _IMA = False
+        cc = shutil.which('gcc') or shutil.which('cc')
+        if cc and sys.platform != 'win32':
+            try:
+                import ctypes
+                src = Path(__file__).resolve().parent / 'ima.c'
+                lib = Path(tempfile.gettempdir()) / 'ffbe_ima.so'
+                if not lib.exists() or lib.stat().st_mtime < src.stat().st_mtime:
+                    subprocess.run([cc, '-O2', '-shared', '-fPIC', '-o', str(lib), str(src)], check=True)
+                _IMA = ctypes.CDLL(str(lib))
+            except (OSError, subprocess.CalledProcessError):
+                _IMA = False
+    return _IMA or None
+
+
+def ima_py(samples: bytes, loop_start: int):
+    """IMA ADPCM igual que ima.c (4 bits por muestra, nibble bajo primero, estado inicial (0, 0))."""
+    import array
+    a = array.array('h')
+    a.frombytes(samples[:len(samples) // 2 * 2])
+    if sys.byteorder == 'big':
+        a.byteswap()
+    n = len(a)
+    out = bytearray((n + 1) // 2)
+    pred = index = 0
+    lp = li = 0
+    step_t, idx_t = IMA_STEP, IMA_IDX
+    for i in range(n):
+        if i == loop_start:
+            lp, li = pred, index
+        step = step_t[index]
+        diff = a[i] - pred
+        code = 0
+        if diff < 0:
+            code = 8
+            diff = -diff
+        vd = step >> 3
+        if diff >= step:
+            code |= 4
+            diff -= step
+            vd += step
+        step >>= 1
+        if diff >= step:
+            code |= 2
+            diff -= step
+            vd += step
+        step >>= 1
+        if diff >= step:
+            code |= 1
+            vd += step
+        pred = pred - vd if code & 8 else pred + vd
+        if pred > 32767:
+            pred = 32767
+        elif pred < -32768:
+            pred = -32768
+        index += idx_t[code]
+        if index < 0:
+            index = 0
+        elif index > 88:
+            index = 88
+        if i & 1:
+            out[i >> 1] |= code << 4
+        else:
+            out[i >> 1] = code
+    return bytes(out), lp, li
 
 
 def adpcm(samples: bytes, loop_start: int):
+    lib = ima()
+    if lib is None:
+        return ima_py(samples, loop_start)
     import ctypes
     n = len(samples) // 2
     out = ctypes.create_string_buffer((n + 1) // 2)
     lp, li = ctypes.c_int16(), ctypes.c_uint8()
-    ima().ima_encode(ctypes.c_char_p(samples), n, out, loop_start, ctypes.byref(lp), ctypes.byref(li))
+    lib.ima_encode(ctypes.c_char_p(samples), n, out, loop_start, ctypes.byref(lp), ctypes.byref(li))
     return out.raw, lp.value, li.value
 
 
@@ -352,7 +422,7 @@ def main() -> int:
             for c, n in cues.items():
                 used.setdefault(op, {})[c] = used.get(op, {}).get(c, 0) + n
     (out / 'se').mkdir(parents=True, exist_ok=True)
-    total = 0
+    total = errores = 0
     for op, acb_path, pre in (('16', se, 'c'), ('105', system, 's')):
         acb = Acb(acb_path)
         for cue in sorted(acb.cues) if everything else sorted(int(c) for c in used.get(op, {})):
@@ -366,14 +436,15 @@ def main() -> int:
                 variants, rnd = acb.cue(cue)
             except Exception as ex:  # noqa: BLE001
                 print('ERROR', pre, cue, ex)
+                errores += 1
                 continue
             n = write_fse(out / 'se' / f'{pre}{cue}.fse', variants, rnd, use_adpcm)
             total += n
             loops = sum(1 for _, l in variants if l)
             print(f'{pre}{cue}: {len(variants)} variante(s){" al azar" if rnd else ""}, '
                   f'{sum(len(s) for s, _ in variants) // 2} muestras{", bucle" if loops else ""}, {n} B')
-    print(f'total {total / 1e6:.1f} MB')
-    return 0
+    print(f'total {total / 1e6:.1f} MB' + (f', {errores} sonidos con error' if errores else ''))
+    return 1 if errores else 0   # build_all.py no da la etapa por terminada
 
 
 if __name__ == '__main__':

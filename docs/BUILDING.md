@@ -36,6 +36,13 @@ don't have to download the ~18 GB of packages) and runs the tools in order. At t
 - `git checkout ... returned non-zero exit status 255` in the sprites stage (Windows): fixed on Nov 29, 2026.
   Update `tools/` (download the repo again or `git pull`) and run the same command: it now retries, downloads in
   small batches and, if some event monster still won't download, carries on without it.
+- `[WinError 32] The process cannot access the file` in the sonido stage, or `FileNotFoundError: [WinError 2]`
+  in the videos stage (Windows): fixed on Dec 1, 2026. Update `tools/` and run only those two stages:
+  `python ffbe-psp-en\tools\build_all.py exvius-offline FFBEBATTLE --etapas sonido,videos`.
+- Since Dec 1, 2026 the script remembers which stages finished (`_trabajo/etapas_hechas.json`): running the same
+  command again skips them and starts at the one that failed. `--todo` redoes everything.
+- To save the whole output to a file for an Issue (PowerShell):
+  `python ffbe-psp-en\tools\build_all.py exvius-offline FFBEBATTLE 2>&1 | Tee-Object -FilePath build_log.txt`
 - `error: unable to read sha1 file of monster_animated/...` in the sprites stage (Windows): fixed on Nov 30,
   2026. The event monsters are now downloaded directly over HTTP. Update `tools/` and run the same command.
 - `json.decoder.JSONDecodeError: Extra data: line 1 column 8` in the batalla stage: fixed on Nov 30, 2026

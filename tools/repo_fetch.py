@@ -117,8 +117,31 @@ def cmd_get(index_path, args):
         dest = os.path.join(out, os.path.basename(name) if flat else name)
         return fetch_one(index, name, dest)
 
-    with ThreadPoolExecutor(8) as ex:
-        total = sum(ex.map(job, names))
+    # los comprimidos (deflate) no se pueden comparar por tamaño: SALIDA/.bajados.json guarda de qué paquete y
+    # posición salió cada uno, para no volver a bajarlos en la siguiente corrida
+    hecho_path = os.path.join(out, '.bajados.json')
+    try:
+        hecho = json.load(open(hecho_path))
+    except (OSError, ValueError):
+        hecho = {}
+
+    def job2(name):
+        dest = os.path.join(out, os.path.basename(name) if flat else name)
+        src = index['files'][name][-1]
+        if hecho.get(name) == src[:3] and os.path.exists(dest):
+            return 0
+        n = fetch_one(index, name, dest)
+        hecho[name] = src[:3]
+        return n
+
+    os.makedirs(out, exist_ok=True)
+    try:
+        with ThreadPoolExecutor(8) as ex:
+            total = sum(ex.map(job2, names))
+    finally:
+        with open(hecho_path + '.part', 'w') as f:
+            json.dump(hecho, f, separators=(',', ':'))
+        os.replace(hecho_path + '.part', hecho_path)
     print(f'{len(names)} archivos, {total / 1e6:.1f} MB nuevos en {out}')
 
 

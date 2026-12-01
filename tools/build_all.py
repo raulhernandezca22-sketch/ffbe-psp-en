@@ -27,6 +27,7 @@ exploraciones; la versión más nueva de las imágenes de mapEffect). Falta solo
 BISHAMON (fx/, ~13 h, opcional: sin ellos el juego funciona sin efectos de pelea ni animación de invocación).
 """
 import argparse
+import json
 import os
 import shutil
 import subprocess
@@ -413,9 +414,10 @@ def main():
     ap.add_argument('repo')
     ap.add_argument('salida')
     ap.add_argument('--trabajo', default=None, help='carpeta para lo bajado (por defecto SALIDA/../_trabajo)')
-    ap.add_argument('--etapas', default=','.join(STAGES))
+    ap.add_argument('--etapas', default=None, help='solo estas etapas (separadas por coma), aunque ya estén hechas')
+    ap.add_argument('--todo', action='store_true', help='rehacer todas las etapas, también las ya terminadas')
     a = ap.parse_args()
-    etapas = a.etapas.split(',')
+    etapas = a.etapas.split(',') if a.etapas else list(STAGES)
     malas = [e for e in etapas if e not in STAGES]
     if malas:
         raise SystemExit(f'unknown stage / etapa desconocida: {", ".join(malas)} (valid / válidas: {", ".join(STAGES)})')
@@ -423,10 +425,23 @@ def main():
     work =a.trabajo or os.path.join(os.path.dirname(os.path.abspath(a.salida)), '_trabajo')
     os.makedirs(work, exist_ok=True)
     os.makedirs(a.salida, exist_ok=True)
+    # _trabajo/etapas_hechas.json: las etapas que terminaron sin error. Al volver a correr el mismo comando se
+    # saltan y se sigue desde la que falló (--todo las rehace; --etapas X corre X aunque ya esté hecha).
+    hechas_path = os.path.join(work, 'etapas_hechas.json')
+    try:
+        hechas = set(json.load(open(hechas_path)))
+    except (OSError, ValueError):
+        hechas = set()
     for name in etapas:
+        if name in hechas and not a.etapas and not a.todo:
+            print(f'== {name}: already done, skipped / ya hecha, se salta (--todo to redo / para rehacerla)')
+            continue
         print(f'== {name}')
         STAGES[name](a.repo, work, a.salida)
-    print('listo:', a.salida)
+        hechas.add(name)
+        with open(hechas_path, 'w') as f:
+            json.dump(sorted(hechas), f)
+    print('listo / done:', a.salida)
 
 
 if __name__ == '__main__':
